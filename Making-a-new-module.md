@@ -4,16 +4,16 @@
 This is a work in progress, the article is not finished yet.
 ```
 
-The `pch2csd` tool parses the Nord Modular G2 binary file with `.pch2`
-extension and converts it into the `.csd` file that can be read by Csound.
+The `pch2csd` tool parses the Nord Modular G2 binary patch file with `.pch2`
+extension and converts it into the `.csd` file of Csound.
 G2's modules are represented as [user-defined opcodes], or UDOs for short. And
-although the pch2csd compiler is working in general, the tool's ability to
+although the pch2csd compiler is generally working, the tool's ability to
 convert your patches depends on the opcodes available. There are more than 200
 modules in NMG2 and not all of them are implemented by this project at the
 moment. Another aspect is how close the UDOs simulate the Nord modules. Some of
 them can be just rough approximations made only to pass compilation, others can
-be more focused on the original sound. In this tutorial we will briefly explain
-how to write your own UDO compatible with the converter.
+be more focused on the original sound. In this tutorial we briefly explain how 
+to write your own UDO, compatible with the converter.
 
 ## How the tool works
 
