@@ -59,10 +59,48 @@ approach separates the implementation and the composition of sound processing
 blocks. Basically, the purpose of the `pch2csd` is to connect the (user)
 provided user-defined opcodes together in the zak-space.
 
-## The structure of the tool
+## Settings things up for the UDO development
 
+To make new modules you need to access the source code. You can either download
+it directly from the GitHub's web interface or use `git` from a terminal. The
+UDOs are located in the directory `pch2csd/resources/modules`. The file name
+consists of number representing the type ID of the Nord module and the `.txt`
+extension, e.g. `194.txt`. Assuming you have Python 3.5 and the project
+[dependencies] installed, you can run the tool directly from the sources by
+invoking the `pch2csd/app.py` script, like this:
+
+```
+python3 pch2csd/app.py -h
+```
+
+## Implementing LevAmp
+
+For the sake of simplicity we will implement a trivial module, the level
+amplifier, or *LevAmp*:
+
+![LevAmp module](https://user-images.githubusercontent.com/1007225/27715504-4f8e45d8-5d40-11e7-8135-76057e4f7261.png)
+
+This module has two parameters, an amplification knob and linear / logarithmic
+scale switch, one input and one output. The module multiplies the input signal
+by the value set by the knob. The blue color of the input and output pins means
+that the module works with control rate signals. But this module, as many other
+ones in G2, can be *polymorphous*, i.e. can change the pin types, from the
+control to the audio rate (blue to red) depending on the type of connected
+cables:
+
+![Nord Modular polymorphism](https://user-images.githubusercontent.com/1007225/27715826-a2979fac-5d42-11e7-92ca-f66b13e688ac.gif)
+
+Other examples of such modules include, for example, EnvADSR and all mixers:
+
+![Nord Modular polymorphism](https://user-images.githubusercontent.com/1007225/27715827-a2c8b290-5d42-11e7-98b7-20fb211264dd.gif)
+
+Note, that all pins in the mixer change their colors, but only two are changed
+in the envelope. Last but not least, when connected to non-convertable pin, the
+rate of the signal passing through a cable is converted on the fly. This
+conversion is handled by the `pch2csd` tool automatically.
 
 [user-defined opcodes]: <https://csound.github.io/docs/manual/opcode.html>
 [(1)]: <http://csound.github.io/get-started.html>
 [zak]: <https://csound.github.io/docs/manual/ZakTop.html>
-
+[dependencies]: <https://github.com/gleb812/pch2csd/blob/master/requirements.txt>
+[value_maps.ods]: <https://github.com/gleb812/pch2csd/blob/master/docs/value_maps.ods>
