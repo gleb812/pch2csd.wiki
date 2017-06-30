@@ -137,7 +137,7 @@ like this:
 ;@ map d BUT002
 
 ;@ args ii,k,k
-opcode iiii,0,0
+opcode LevAmp iiii,0,0
   iKnob, iScale, izIn, izOut xin
   iMult = 1
   if iScale == 0 then   ; linear state
@@ -150,7 +150,7 @@ opcode iiii,0,0
 endop
 
 ;@ args ii,a,a
-opcode iiii,0,0
+opcode LevAmp iiii,0,0
   iKnob, iScale, izIn, izOut xin
   iMult = 1
   if iScale == 0 then  ; linear state
@@ -162,10 +162,12 @@ opcode iiii,0,0
   zaw aIn*iMult
 endop
 ```
-
+[value_maps.ods]
 TODO: description of the example
 
 ## Contributing
+
+TODO
 
 [user-defined opcodes]: <https://csound.github.io/docs/manual/opcode.html>
 [(1)]: <http://csound.github.io/get-started.html>
