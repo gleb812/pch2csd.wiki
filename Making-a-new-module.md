@@ -75,6 +75,8 @@ python3 pch2csd/app.py -h
 
 ## Implementing LevAmp
 
+### Exploring the module
+
 For the sake of simplicity we will implement a trivial module, the level
 amplifier, or *LevAmp*:
 
@@ -98,6 +100,72 @@ Note, that all pins in the mixer change their colors, but only two are changed
 in the envelope. Last but not least, when connected to non-convertable pin, the
 rate of the signal passing through a cable is converted on the fly. This
 conversion is handled by the `pch2csd` tool automatically.
+
+### Writing a template
+
+First we make a simple patch consisting of a single LevAmp module and checking
+its type id:
+
+```
+$ pch2csd -p LevAmp.pch2
+...
+Name      ID    Type  Parameters    Area
+------  ----  ------  ------------  ------
+LevAmp     1      81  [64, 0]       VOICE
+...
+```
+
+So, the LevAmp integer type is 81. This module makes it simple to understand,
+that the first parameter is a knob, and the second is the button. Other modules
+may experimentation to understand the mappings between parameters and the
+knobs.
+
+Now let's check is there is already an UDO template for this module:
+
+```
+$ pch2csd --check-template 81
+TODO
+```
+
+Error message means that the UDO hasn't been properly implemented yet. We have
+many unfinished templates in the `pch2csd/resources/modules` directory to get
+you started quite quickly. The UDO for this module can look like this:
+like this:
+
+```csound-orc
+;@ map s 2 LVLamp 
+;@ map d BUT002
+
+;@ args ii,k,k
+opcode iiii,0,0
+  iKnob, iScale, izIn, izOut xin
+  iMult = 1
+  if iScale == 0 then   ; linear state
+    iMult = iKnob
+  else                  ; decibel scale
+    iMult = iKnob / 50  ; TODO properly implement logarithmic mapping
+  endif
+  kIn zkr izIn
+  zkw kIn*iMult
+endop
+
+;@ args ii,a,a
+opcode iiii,0,0
+  iKnob, iScale, izIn, izOut xin
+  iMult = 1
+  if iScale == 0 then  ; linear state
+    iMult = iKnob                                                    
+  else                 ; decibel scale
+    iMult = iKnob / 5  ; TODO properly implement logarithmic mapping0
+  endif
+  aIn zar izIn
+  zaw aIn*iMult
+endop
+```
+
+TODO: description of the example
+
+## Contributing
 
 [user-defined opcodes]: <https://csound.github.io/docs/manual/opcode.html>
 [(1)]: <http://csound.github.io/get-started.html>
