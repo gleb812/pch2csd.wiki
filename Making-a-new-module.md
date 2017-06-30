@@ -129,11 +129,11 @@ Found module of this type: LevAmp
 ERROR UdoTemplate(LevAmp, 81.txt): no opcode 'args' annotations were found in the template
 ```
 
-Error message tells us that the `.txt` file with the UDO exists, but it hasn't
-been properly implemented yet. This message in particular informs us that no
-special opcode annotations were found. The `args` annotations declare the
-number of UI parameters, as well as a number and types (audio or control rates)
-of inlets and outlets for connecting cables.
+The error message tells us that the `.txt` file with the UDO exists, but it
+hasn't been properly implemented yet. This message in particular informs us
+that no special opcode annotations were found. The `args` annotations declare
+the number of UI parameters, as well as a number and types (audio or control
+rates) of inlets and outlets for connecting cables.
 
 We have many unfinished templates in the `pch2csd/resources/modules` directory
 to get you started quite quickly. The UDO for the module `LevAmp` module can
