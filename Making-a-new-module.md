@@ -124,13 +124,20 @@ Now let's check is there is already an UDO template for this module:
 
 ```
 $ pch2csd --check-template 81
-TODO
+Checking UDO for the type ID 81
+Found module of this type: LevAmp
+ERROR UdoTemplate(LevAmp, 81.txt): no opcode 'args' annotations were found in the template
 ```
 
-Error message means that the UDO hasn't been properly implemented yet. We have
-many unfinished templates in the `pch2csd/resources/modules` directory to get
-you started quite quickly. The UDO for this module can look like this:
-like this:
+Error message tells us that the `.txt` file with the UDO exists, but it hasn't
+been properly implemented yet. This message in particular informs us that no
+special opcode annotations were found. The `args` annotations declare the
+number of UI parameters, as well as a number and types (audio or control rates)
+of inlets and outlets for connecting cables.
+
+We have many unfinished templates in the `pch2csd/resources/modules` directory
+to get you started quite quickly. The UDO for the module `LevAmp` module can
+look like this:
 
 ```csound-orc
 ;@ map s 2 LVLamp 
