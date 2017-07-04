@@ -222,8 +222,71 @@ This action will create the Csound source file `LevAmp.pch2.csd` in the same
 directory:
 
 ```csound-csd
-TODO: print the LevAmp.pch2.csd contents here
+<CsoundSynthesizer>
+<CsOptions>
+</CsOptions>
+<CsInstruments>
+sr = 44100 ;96000?
+kr = 22050 ;24000?
+nchnls = 2
+0dbfs = 1
+
+zakinit 2, 2
+
+; Function tables for rectifier 
+giHalfPos ftgen 10, 0, 32768, 7, 0, 16384, 0, 16384, 1
+giHalfNeg ftgen 11, 0, 32768, 7, -1, 16384, 0
+giFullPos ftgen 12, 0, 32768, 7, 1, 16384, 0, 16384, 1
+giFullNeg ftgen 13, 0, 32768, 7, -1, 16384, 0, 16384, -1
+;---------------------------------
+; Function tables for sequencer
+giSeqTab1 ftgen 20, 0, 16, -2, 1,0,0,0, 1,0,0,0, 1,0,0,0, 1,0,0,0 
+giSeqTab2 ftgen 20, 0, 16, -2, 1,0,0,0, 1,0,0,0, 1,0,0,0, 1,0,0,0 
+;----------------------------------
+; Function table generation block
+giSin ftgen 1, 0, 16384, 10, 1
+giTri ftgen 2, 0, 16384, 7, 0, 4096, 1, 8192, -1, 4096, 0
+giSaw ftgen 3, 0, 16384, 7, 1, 16384, -1
+giSqr50 ftgen 4, 0, 16384, 7, 1, 8192, 1, 0, -1
+giSqr25 ftgen 5, 0, 16384, 7, 1, 4096, 1, 0, -0.25
+giSqr10 ftgen 6, 0, 16384, 7, 1, 1024, 1, 0, -0.0625
+;---------------------------------
+
+;@ args ii,k,k
+opcode LevAmp_v0,0,iiii
+iKnob, iScale, izIn, izOut xin
+iMult = iKnob  ; TODO properly implement logarithmic mapping
+kIn zkr izIn
+zkw kIn*iMult
+endop
+
+; --------------------
+; VOICE AREA
+instr 1
+; Module    Parameters    Inlets      Outlets
+LevAmp_v0   1.0,0,        1,                0
+endin
+
+; --------------------
+; FX AREA
+instr 2
+; Module    Parameters    Inlets    Outlets
+endin
+
+</CsInstruments>
+<CsScore>
+i1 0 [60*60*24*7]
+i2 0 [60*60*24*7]
+</CsScore>
+</CsoundSynthesizer>
 ```
+
+Please note, that by default inlet of LevAmp_v0 opcode is connected to the bus
+`1` and the outlet to the bus `0` in the zak-space. These are the special
+buses: bus `0` is used as the “trash” bus, where we simply send audio and never
+read from it, and bus `1` is a bus which contains only zeros. By default, all
+unused outlets are passing signals to the bus `0`, and all unused inlets are
+receiving zero signal from the bus `1`.
 
 To run this file in Csound, you can use [the command line interface] or, for
 example, [CsoundQt] to make things even more simplier.
