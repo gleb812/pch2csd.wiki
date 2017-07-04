@@ -286,7 +286,8 @@ Please note, that by default inlet of LevAmp_v0 opcode is connected to the bus
 buses: bus `0` is used as the “trash” bus, where we simply send audio and never
 read from it, and bus `1` is a bus which contains only zeros. By default, all
 unused outlets are passing signals to the bus `0`, and all unused inlets are
-receiving zero signal from the bus `1`.
+receiving zero signal from the bus `1`. The `_v0` suffix of the opcode name
+means that the first UDO version, the *k-rate* one, was used. 
 
 To run this file in Csound, you can use [the command line interface] or, for
 example, [CsoundQt] to make things even more simplier.
