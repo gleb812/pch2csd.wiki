@@ -5,15 +5,15 @@ This is a work in progress, the article is not finished yet.
 ```
 
 The `pch2csd` tool parses the Nord Modular G2 binary patch file with `.pch2`
-extension and converts it into the `.csd` file of Csound.
-G2's modules are represented as [user-defined opcodes], or UDOs for short. And
-although the pch2csd compiler is generally working, the tool's ability to
-convert your patches depends on the opcodes available. There are more than 200
-modules in NMG2 and not all of them are implemented by this project at the
-moment. Another aspect is how close the UDOs simulate the Nord modules. Some of
-them can be just rough approximations made only to pass compilation, others can
-be more focused on the original sound. In this tutorial we briefly explain how 
-to write your own UDO, compatible with the converter.
+extension and converts it into the `.csd` file of Csound. G2's modules are
+represented as [user-defined opcodes], or UDOs for short. And although the
+pch2csd compiler is generally working, the tool's ability to convert your
+patches depends on the opcodes available. There are more than 200 modules in
+NMG2 and not all of them are implemented by this project at the moment. Another
+aspect is how close the UDOs simulate the Nord modules. Some of them can be
+just rough approximations made only to pass compilation, others can be more
+focused on the original sound. In this tutorial we briefly explain how to write
+your own UDO, compatible with the converter.
 
 ## How the tool works
 
@@ -136,48 +136,117 @@ the number of UI parameters, as well as the number and types (audio or control
 rates) of inlets and outlets (ports for connecting virtual cables).
 
 We have many unfinished templates in the `pch2csd/resources/modules` directory
-to get you started quite quickly. The UDO for the module `LevAmp` module can
-look like this:
+to get you started quite quickly. You can put your new module into the user
+directory `~/pch2csd/modules`. When looking up the module template— the
+converter first checks the local directory, and if it didn't find the template
+there, it falls back to the default directory. This makes it convenient to
+test new module implementation without running local version of the tool.
+
+The UDO for the module `LevAmp` module can look like this:
 
 ```csound-orc
-;@ map s 2 LVLamp 
+;@ map s 2 LVLamp CLAEXP 
 ;@ map d BUT002
 
 ;@ args ii,k,k
-opcode LevAmp iiii,0,0
+opcode LevAmp,0,iiii
   iKnob, iScale, izIn, izOut xin
-  iMult = 1
-  if iScale == 0 then   ; linear state
-    iMult = iKnob
-  else                  ; decibel scale
-    iMult = iKnob / 50  ; TODO properly implement logarithmic mapping
-  endif
+  iMult = iKnob  ; TODO properly implement logarithmic mapping
   kIn zkr izIn
   zkw kIn*iMult
 endop
 
 ;@ args ii,a,a
-opcode LevAmp iiii,0,0
+opcode LevAmp,0,iiii
   iKnob, iScale, izIn, izOut xin
-  iMult = 1
-  if iScale == 0 then  ; linear state
-    iMult = iKnob                                                    
-  else                 ; decibel scale
-    iMult = iKnob / 5  ; TODO properly implement logarithmic mapping0
-  endif
+  iMult = iKnob
   aIn zar izIn
   zaw aIn*iMult
 endop
 ```
-[value_maps.ods]
-TODO: description of the example
+
+We introduced several special annotations to help the tool in the conversion
+process. They are all put in the comments like this: `;@ <...>', and currently
+can be of the following types:
+
+- `;@ args <parameters>,<inputs>,<outputs>` — these annotations should be added
+  just before the `[opcode]` definition. Their function is to declare the number
+  of parameters, input and output buses, as well the buses' signal types. They
+  are needed for the tool to properly establish connections between the modules
+  in the *[zak]-space*, as well as to properly convert between cable types and
+  to choose a proper UDO variant in the case of polymorphous modules. In the
+  example above, the `args` annotations of the two UDO variants declare two
+  input parameters as `ii`, one input parameter and one output parameter. The
+  two UDO variants differ by the types of inputs and outputs: in the first UDO
+  input and output are of the *k-rate* type, adn in the second UDO they are of
+  the *a-rate* type. The converter chooses only one UDO for the module depending
+  on what types of cables are coming into the module.
+- `;@ map <args>`. The NM stores module parameter values as MIDI values
+  (0..127), which are mapped to something more sensible — like the attack time
+  in milliseconds or the compressor threshold in dB — inside the module itself.
+  The `map` annotations are made to tell the converter what mapping tables
+  should be used in each parameter of this concrete module implementation. The
+  tables are defined in the [value_maps.json] file, which is generated from the
+  [value_maps.ods] LibreOffice spreadsheet. In the example above the mappings
+  correspond to the first and the second parameters of the module: the scaling
+  of the input signal and the `lin-log` scaling switch. The first mapping has
+  the type of `s` (mnemonic is *switch*), and it states that the mapping table
+  used for this module is either `LVLamp` or `CLAEXP`; which one exactly is
+  defined by the value of the parameter `2`. If the second parameter's value is
+  `0`, than the table `LVLamp` is chosen, if the value is `1`, then `CLAEXP`.
+  The second parameter has the type of `d` (mnemonic for *direct*), and it just
+  maps the parameter value using the table `BUT002`. Check the [value_maps.ods]
+  spreadsheet in the `docs` directory to check the available mapping types.
+  Please note, that the module above is simplified for the sake of tutorial and
+  the `CLAEXP` table is not what exactly corresponds for the `lin` scale of the
+  `LevAmp` module: we left a TODO comment in the code to be able to get back to
+  it later on. If you want to precisely simulate the the NMG2 sound you may want
+  to use a table that corresponds the module's parameter values exactly.
+- `;@ todo <comment>` — this is a one line comment to document unfinished
+  functionality. It will be put on the [Module implementation status]
+  automatically by Travis CI. `NOTE: the support of this annotation is currently
+  under development. You are advised to use it, but the functionality will be
+  added in the future`
+
+## Testing the UDO
+
+Once you have created your UDO template and saved it as a file `81.txt` in the
+`~/pch2csd/modules` directory, you can run the `pch2csd` tool from the command
+line to convert the patch with the new UDO:
+
+```
+pch2csd LevAmp.pch2
+```
+
+This action will create the Csound source file `LevAmp.pch2.csd` in the same
+directory:
+
+```csound-csd
+TODO: print the LevAmp.pch2.csd contents here
+```
+
+To run this file in Csound, you can use [the command line interface] or, for
+example, [CsoundQt] to make things even more simplier.
 
 ## Contributing
 
-TODO
+The converter code can be considered to be stable, but the tool itself lacks of
+many essential modules implemented as UDOs. We are slowly implementing them, but
+if you wish to help, it will be greatly appreciated. The list of modules and
+their implementations status can be found on the “[Module implementation
+status]” wiki page. You can submit your implementations either through pull
+requests to the [main repo] or just file up the [issue] with your code if you're
+not proficient with Git, and we will upload it ourselves. The code contribution
+are warmly appreciated as well!
 
 [user-defined opcodes]: <https://csound.github.io/docs/manual/opcode.html>
 [(1)]: <http://csound.github.io/get-started.html>
 [zak]: <https://csound.github.io/docs/manual/ZakTop.html>
 [dependencies]: <https://github.com/gleb812/pch2csd/blob/master/requirements.txt>
 [value_maps.ods]: <https://github.com/gleb812/pch2csd/blob/master/docs/value_maps.ods>
+[opcode]: <https://csound.github.io/docs/manual/opcode.html>
+[the command line interface]: <http://write.flossmanuals.net/csound/a-make-csound-run/>
+[CsoundQt]: <https://csoundqt.github.io/>
+[Module implementation status]: <https://github.com/gleb812/pch2csd/wiki/Module-implementation-status>
+[main repo]: <https://github.com/gleb812/pch2csd>
+[issue]: <https://github.com/gleb812/pch2csd/issues>
