@@ -308,6 +308,7 @@ are warmly appreciated as well!
 [zak]: <https://csound.github.io/docs/manual/ZakTop.html>
 [dependencies]: <https://github.com/gleb812/pch2csd/blob/master/requirements.txt>
 [value_maps.ods]: <https://github.com/gleb812/pch2csd/blob/master/docs/value_maps.ods>
+[value_maps.json]: <https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/value_maps.json>
 [opcode]: <https://csound.github.io/docs/manual/opcode.html>
 [the command line interface]: <http://write.flossmanuals.net/csound/a-make-csound-run/>
 [CsoundQt]: <https://csoundqt.github.io/>
