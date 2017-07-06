@@ -202,11 +202,6 @@ can be of the following types:
   `LevAmp` module: we left a TODO comment in the code to be able to get back to
   it later on. If you want to precisely simulate the the NMG2 sound you may want
   to use a table that corresponds the module's parameter values exactly.
-- `;@ todo <comment>` — this is a one line comment to document unfinished
-  functionality. It will be put on the [Module implementation status]
-  automatically by Travis CI. `NOTE: the support of this annotation is currently
-  under development. You are advised to use it, but the functionality will be
-  added in the future`
 
 ## Testing the UDO
 
