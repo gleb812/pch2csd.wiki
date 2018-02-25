@@ -7,3 +7,9 @@ It seems like the sawtooth wave is made by looping of a kind of sinusoid. Higher
 ## Update
 
 ![qwe_download](https://user-images.githubusercontent.com/1007225/36485450-ee3747fe-1724-11e8-9741-cdefb83a63f2.png)
+
+## Update 2
+
+It turned out to be much simpler. The waveform is an ideal saw processed with a high-pass filter.
+
+![2018-02-25-213436_901x715_scrot](https://user-images.githubusercontent.com/1007225/36645580-bcb5436e-1a73-11e8-84ae-b2082dd25881.png)
