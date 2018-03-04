@@ -9,6 +9,9 @@
 > will differ a little: it will include a column with mode values
 > after parameters but before inlets. UDO developers should treat
 > these values as typical integer arguments.
+>
+> Also, option `-m` can help you a lot in the module implementations.
+> [[Example](https://github.com/gleb812/pch2csd/issues/6#issuecomment-370253287)].
 
 The `pch2csd` tool parses the Nord Modular G2 binary patch file with `.pch2`
 extension and converts it into the `.csd` file of Csound. G2's modules are
