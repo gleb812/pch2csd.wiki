@@ -2,7 +2,9 @@
 
 > This is a work in progress, the article is not finished yet.
 
-> **Note (2018-03-04):** We recently added the ability to parse module modes,
+> **Note (2018-03-04,
+> issue [#7](https://github.com/gleb812/pch2csd/issues/7)):**
+> We have recently added the ability to parse module modes,
 > which is not reflected in this tutorial yet. The instrument code
 > will differ a little: it will include a column with mode values
 > after parameters but before inlets. UDO developers should treat
