@@ -1,8 +1,12 @@
 # Making a module
 
-```
-This is a work in progress, the article is not finished yet.
-```
+> This is a work in progress, the article is not finished yet.
+
+> **Note:** We recently added the ability to parse module modes,
+> which is not reflected in this tutorial yet. The instrument code
+> will differ a little: it will include a column with mode values
+> after parameters but before inlets. UDO developers should treat
+> these values as typical integer arguments.
 
 The `pch2csd` tool parses the Nord Modular G2 binary patch file with `.pch2`
 extension and converts it into the `.csd` file of Csound. G2's modules are
