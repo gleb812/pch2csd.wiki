@@ -4,10 +4,37 @@ To properly map parameters of the modules in a Nord Modular patch to Csound code
 
 - How to map a module parameter from MIDI (as it’s stored in the patch file) to the actual value that is meaningful in the context of a module (pitch, milliseconds, amplitude in different scales, etc.).
 - Order and type (control- or audio-rate) of the inlets and outlets in a module.
-- Human readable parameter names for easier module implementation.
+- Human readable parameter names to assist the module implementation process.
 - TODO information.
 
 This page documents what type of annotations the converter supports, as well as how to use them.
+
+## Quick and dirty cheat-sheet
+
+Annotations for the LevAmp module (taken from the [tutorial](https://github.com/gleb812/pch2csd/wiki/Making-a-new-module))
+
+```csound-orc
+;@ map Amp          s LinLogSwitch LVLamp CLAEXP 
+;@ map LinLogSwitch d              BUT002
+
+;@ ins k:In
+;@ outs k:Out
+opcode LevAmp,0,iiii
+  iKnob, iScale, izIn, izOut xin
+  iMult = iKnob  ; TODO properly implement logarithmic mapping
+  kIn zkr izIn
+  zkw kIn*iMult
+endop
+
+;@ ins a:In
+;@ outs a:Out
+opcode LevAmp,0,iiii
+  iKnob, iScale, izIn, izOut xin
+  iMult = iKnob
+  aIn zar izIn
+  zaw aIn*iMult
+endop
+```
 
 ## Understanding annotations
 
@@ -41,15 +68,54 @@ The syntax differs slightly for these mapping types. Let’s see an example (squ
 
 The first mapping is a direct one (`d`) — it maps a parameter to the table `TableName`. The second parameter is a switch (`s`) — it enumerates a number of tables (`TableName1 TableName2 ... TableName3`) and refers to another parameter which controls which table is used (`otherMapNameOrIndex`). This reference can be either a number of parameter (starting with 1) or a name provided in the optional argument (`MapName`). It’s fine for the converter to use integer parameter indices instead of human-readable names, but we typically advice humans against using it for obvious reasons.
 
+The map annotations order should follow the parameter order in a patch. E.g. the first annotation maps the first parameter, the second annotations maps the second one, and so on.
+
 To wrap up, here is how the mapping annotation for the `LevAmp` UDO implementation can look like (taken from the [tutorial](https://github.com/gleb812/pch2csd/wiki/Making-a-new-module)):
 
 ```
 ;@ map s 2 LVLamp CLAEXP 
 ;@ map d BUT002
+opcode ...
+endop
 ```
 ```
 ;@ map Amp s 2 LVLamp CLAEXP 
 ;@ map LinLog d BUT002
+opcode ...
+...
+...
+endop
 ```
 
-## Practical guide
+### `mode` annotation
+
+Weirdly enough, some on-screen controls in the patch editor are not parameters, but “modes”. These include oscillator shapes, … , and others. We don’t know for sure why they are stored differently in the patch than parameters, so we treat them as different things. Luckily for you, they are much easier to annotate than parameters. The syntax is as follows:
+
+```
+;@ mode ModeName [Name1 Name2 ...]
+```
+
+As you can see, the annotation consists of mode name with an optional mode interpretation list. E.g. for the oscillator you may have the following mode
+
+```
+;@ mode OscShape Sine Triangle Saw Square ...
+```
+
+The interpretations (as well as human-readable parameter names) make your development more convenient. With `-m` command line-argument you can print all these values to console to debug the UDO easier.
+
+### `ins` and `outs` annotations
+
+These annotations describe the types of inlets and outlets of a module. Their function is to declare the number of input and output buses, as well as their signal types. They are needed for the converter to properly establish connections between the modules in the zak-space, as well as to properly convert between cable types and to choose a proper UDO variant in the case of polymorphous modules. These annotations should be placed just before the `opcode` definition.
+
+Syntax:
+
+```
+;@ ins k k a a ...
+;@ ins k:ControlIn1 k:ControlIn2 a:AudioIn1 a:AudioIn1 ...
+
+;@ outs k k a a ...
+;@ outs k:ControlIn1 k:ControlIn2 a:AudioIn1 a:AudioIn1 ...
+```
+
+Each annotation contains a white-space-separated list of signal types (`k` for control-rate, `a` for audio-rate). You can provide human readable names for the inlets and outlets with a semicolon.
+
