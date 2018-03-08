@@ -41,7 +41,7 @@ endop
 Annotations are non-block Csound comments that conform to a special format. In general, an annotation looks like this:
 
 ```
-;@ annotationType argument1, argument2, ...
+;@ annotationType argument1 argument2 ...
 ```
 
 It starts with a semicolon immediately followed by the ‘at’ symbol (`;@`). Csound will treat such line as comment, but the ‘pch2csd’ tool recognizes it as special and will try to process it. The next token (`annotationType`) identifies the *type of information* this line contains followed by comma-separated arguments, which represent the *data* used by the converter to generate code.
