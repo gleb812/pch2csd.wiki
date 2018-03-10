@@ -64,7 +64,7 @@
 | [`50.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/50.txt) | `ConstSwT` | ```error (50.txt): the number of 'intypes' in UDO is not consistent with the declared annotations``` |
 | [`112.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/112.txt) | `LevAdd` | ```error (112.txt): the number of 'intypes' in UDO is not consistent with the declared annotations``` |
 | [`157.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/157.txt) | `LevConv` | ```error (157.txt): the number of 'intypes' in UDO is not consistent with the declared annotations``` |
-| [`81.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/81.txt) | `LevAmp` | ```OK``` |
+| [`81.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/81.txt) | `LevAmp` | ```TODO: properly implement logarithmic mapping``` |
 | [`44.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/44.txt) | `LevMult` | ```error (44.txt): the number of 'intypes' in UDO is not consistent with the declared annotations``` |
 | [`117.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/117.txt) | `LevMod` | ```error (117.txt): the number of 'intypes' in UDO is not consistent with the declared annotations``` |
 | [`71.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/71.txt) | `EnvFollow` | ```error (71.txt): the number of 'intypes' in UDO is not consistent with the declared annotations``` |
