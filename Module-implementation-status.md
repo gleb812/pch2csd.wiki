@@ -38,7 +38,7 @@
 | [`87.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/87.txt) | `FltLP` | ```error (87.txt, line 7): can't parse the annotation``` |
 | [`134.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/134.txt) | `FltHP` | ```OK``` |
 | [`51.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/51.txt) | `FltNord` | ```error: no template file for the module with id 51``` |
-| [`92.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/92.txt) | `FltClassic` | ```error (92.txt): the number of 'intypes' in UDO is not consistent with the declared annotations``` |
+| [`92.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/92.txt) | `FltClassic` | ```TODO: KBT, Pitch modulation..``` |
 | [`49.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/49.txt) | `FltMulti` | ```error: no template file for the module with id 49``` |
 | [`54.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/54.txt) | `FltStatic` | ```error (54.txt): the number of 'intypes' in UDO is not consistent with the declared annotations``` |
 | [`102.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/102.txt) | `FltPhase` | ```error: no template file for the module with id 102``` |
