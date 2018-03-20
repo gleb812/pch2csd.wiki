@@ -13,7 +13,7 @@
 | [`156.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/156.txt) | `NoteDet` | ```error (156.txt, line 1): can't parse the annotation``` |
 | [`126.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/126.txt) | `Name` | ```error: no template file for the module with id 126``` |
 | [`97.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/97.txt) | `OscA` | ```OK``` |
-| [`7.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/7.txt) | `OscB` | ```error: no template file for the module with id 7``` |
+| [`7.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/7.txt) | `OscB` | ```OK``` |
 | [`9.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/9.txt) | `OscC` | ```error: no template file for the module with id 9``` |
 | [`96.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/96.txt) | `OscD` | ```error (96.txt, line 0): can't find a reference where the map-switch annotation points to``` |
 | [`183.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/183.txt) | `OscPM` | ```error: no template file for the module with id 183``` |
