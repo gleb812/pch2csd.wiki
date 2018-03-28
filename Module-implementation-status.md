@@ -20,7 +20,7 @@
 | [`163.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/163.txt) | `OscShpA` | ```error: no template file for the module with id 163``` |
 | [`8.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/8.txt) | `OscShpB` | ```error: no template file for the module with id 8``` |
 | [`164.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/164.txt) | `OscDual` | ```TODO: No PhM for SAW, PWM signals aren't -64..+64, No Soft function``` |
-| [`106.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/106.txt) | `OscNoise` | ```error: no template file for the module with id 106``` |
+| [`106.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/106.txt) | `OscNoise` | ```TODO: No Width Modulation```<br>```TODO: No Width Modulation``` |
 | [`31.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/31.txt) | `Noise` | ```error (31.txt): the number of 'intypes' in UDO is not consistent with the declared annotations``` |
 | [`29.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/29.txt) | `MetNoise` | ```error: no template file for the module with id 29``` |
 | [`196.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/196.txt) | `OscPerc` | ```TODO: Seems to work. Check Decay time``` |
@@ -113,7 +113,7 @@
 | [`41.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/41.txt) | `EnvH` | ```TODO: Completed. Needs check for optimization``` |
 | [`55.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/55.txt) | `EnvD` | ```TODO: Completed. Check for optimization``` |
 | [`84.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/84.txt) | `EnvADR` | ```error: no template file for the module with id 84``` |
-| [`46.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/46.txt) | `EnvAHD` | ```OK``` |
+| [`46.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/46.txt) | `EnvAHD` | ```error (46.txt): the number of 'intypes' in UDO is not consistent with the declared annotations``` |
 | [`119.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/119.txt) | `EnvADDSR` | ```error: no template file for the module with id 119``` |
 | [`52.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/52.txt) | `EnvMulti` | ```error: no template file for the module with id 52``` |
 | [`169.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/169.txt) | `ModAHD` | ```error (169.txt): the number of 'intypes' in UDO is not consistent with the declared annotations``` |
