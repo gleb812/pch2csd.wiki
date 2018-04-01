@@ -16,7 +16,7 @@
 | [`7.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/7.txt) | `OscB` | ```OK``` |
 | [`9.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/9.txt) | `OscC` | ```error (9.txt): the number of 'intypes' in UDO is not consistent with the declared annotations``` |
 | [`96.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/96.txt) | `OscD` | ```error (96.txt, line 0): can't find a reference where the map-switch annotation points to``` |
-| [`183.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/183.txt) | `OscPM` | ```error: no template file for the module with id 183``` |
+| [`183.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/183.txt) | `OscPM` | ```error (183.txt): the number of 'intypes' in UDO is not consistent with the declared annotations``` |
 | [`163.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/163.txt) | `OscShpA` | ```error: no template file for the module with id 163``` |
 | [`8.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/8.txt) | `OscShpB` | ```error: no template file for the module with id 8``` |
 | [`164.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/164.txt) | `OscDual` | ```TODO: No PhM for SAW, PWM signals aren't -64..+64, No Soft function``` |
