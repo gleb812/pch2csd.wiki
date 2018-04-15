@@ -137,13 +137,13 @@
 | [`82.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/82.txt) | `Rect` | ```error (82.txt): the number of 'intypes' in UDO is not consistent with the declared annotations``` |
 | [`184.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/184.txt) | `Mix11A` | ```OK``` |
 | [`185.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/185.txt) | `Mix11S` | ```OK``` |
-| [`194.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/194.txt) | `Mix21A` | ```TODO: lin/log scale, chain input```<br>```TODO: lin/log scale, chain input``` |
-| [`66.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/66.txt) | `Mix21B` | ```error (66.txt): the number of 'intypes' in UDO is not consistent with the declared annotations``` |
-| [`193.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/193.txt) | `Mix41A` | ```error (193.txt): the number of 'intypes' in UDO is not consistent with the declared annotations``` |
-| [`19.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/19.txt) | `Mix41B` | ```error (19.txt): the number of 'intypes' in UDO is not consistent with the declared annotations``` |
-| [`123.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/123.txt) | `Mix41C` | ```error (123.txt): the number of 'intypes' in UDO is not consistent with the declared annotations``` |
-| [`140.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/140.txt) | `Mix41S` | ```error (140.txt): the number of 'intypes' in UDO is not consistent with the declared annotations``` |
-| [`116.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/116.txt) | `Mix81A` | ```error (116.txt): the number of 'intypes' in UDO is not consistent with the declared annotations``` |
+| [`194.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/194.txt) | `Mix21A` | ```OK``` |
+| [`66.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/66.txt) | `Mix21B` | ```OK``` |
+| [`193.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/193.txt) | `Mix41A` | ```OK``` |
+| [`19.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/19.txt) | `Mix41B` | ```OK``` |
+| [`123.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/123.txt) | `Mix41C` | ```OK``` |
+| [`140.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/140.txt) | `Mix41S` | ```OK``` |
+| [`116.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/116.txt) | `Mix81A` | ```OK``` |
 | [`40.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/40.txt) | `Mix81B` | ```OK``` |
 | [`161.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/161.txt) | `MixFader` | ```error (161.txt): the number of 'intypes' in UDO is not consistent with the declared annotations``` |
 | [`48.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/48.txt) | `MixStereo` | ```error (48.txt): the number of 'intypes' in UDO is not consistent with the declared annotations``` |
