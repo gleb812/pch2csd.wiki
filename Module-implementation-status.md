@@ -145,10 +145,10 @@
 | [`140.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/140.txt) | `Mix41S` | ```OK``` |
 | [`116.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/116.txt) | `Mix81A` | ```OK``` |
 | [`40.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/40.txt) | `Mix81B` | ```OK``` |
-| [`161.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/161.txt) | `MixFader` | ```error (161.txt): the number of 'intypes' in UDO is not consistent with the declared annotations``` |
-| [`48.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/48.txt) | `MixStereo` | ```error (48.txt): the number of 'intypes' in UDO is not consistent with the declared annotations``` |
-| [`47.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/47.txt) | `Pan` | ```error (47.txt): the number of 'intypes' in UDO is not consistent with the declared annotations``` |
-| [`18.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/18.txt) | `XFade` | ```error (18.txt): the number of 'intypes' in UDO is not consistent with the declared annotations``` |
+| [`161.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/161.txt) | `MixFader` | ```OK``` |
+| [`48.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/48.txt) | `MixStereo` | ```OK``` |
+| [`47.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/47.txt) | `Pan` | ```OK``` |
+| [`18.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/18.txt) | `XFade` | ```OK``` |
 | [`113.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/113.txt) | `Fade1` | ```error (113.txt): the number of 'intypes' in UDO is not consistent with the declared annotations``` |
 | [`114.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/114.txt) | `Fade2` | ```error (114.txt): the number of 'intypes' in UDO is not consistent with the declared annotations``` |
 | [`64.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/64.txt) | `Gate` | ```error (64.txt): the number of 'intypes' in UDO is not consistent with the declared annotations``` |
