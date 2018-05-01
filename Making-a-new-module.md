@@ -190,16 +190,17 @@ We introduced several special annotations to help the tool in the conversion
 process. They are all put in the comments like this: `;@ <...>', and currently
 can be of the following types:
 
-- `;@ args <parameters>,<inputs>,<outputs>` — these annotations should be added
-  just before the `[opcode]` definition. Their function is to declare the number
-  of parameters, input and output buses, as well the buses' signal types. They
-  are needed for the tool to properly establish connections between the modules
-  in the *[zak]-space*, as well as to properly convert between cable types and
-  to choose a proper UDO variant in the case of polymorphous modules. In the
-  example above, the `args` annotations of the two UDO variants declare two
-  input parameters as `ii`, one input parameter and one output parameter. The
-  two UDO variants differ by the types of inputs and outputs: in the first UDO
-  input and output are of the *k-rate* type, adn in the second UDO they are of
+- `;@ ins <list of input types>` `;@ outs <list of out types>` 
+  — these annotations should be added just before the `[opcode]` definition.
+  Their function is to declare the number of input and output buses,
+  as well the buses' signal types. They are needed for the tool to properly 
+  establish connections between the modules in the *[zak]-space*,
+  as well as to properly convert between cable types and to choose a proper UDO
+  variant in the case of polymorphous modules. 
+  In the example above, the `ins` annotation of the default UDO variant declare one
+  input as `k`, and also one output of the same type. 
+  The two UDO variants differ by the types of inputs and outputs: in the first UDO
+  inputs and outputs are of the *k-rate* type, and in the second UDO they are of
   the *a-rate* type. The converter chooses only one UDO for the module depending
   on what types of cables are coming into the module.
 - `;@ map <args>`. The NM stores module parameter values as a 7-bit MIDI values
@@ -228,8 +229,8 @@ directory:
 <CsOptions>
 </CsOptions>
 <CsInstruments>
-sr = 44100 ;96000?
-kr = 22050 ;24000?
+sr = 96000
+kr = 24000
 nchnls = 2
 0dbfs = 1
 
@@ -253,20 +254,27 @@ giSqr50 ftgen 4, 0, 16384, 7, 1, 8192, 1, 0, -1
 giSqr25 ftgen 5, 0, 16384, 7, 1, 4096, 1, 0, -0.25
 giSqr10 ftgen 6, 0, 16384, 7, 1, 1024, 1, 0, -0.0625
 ;---------------------------------
+giCLAEXP ftgen 100, 0, 128, 2, 0.0, 0.008, 0.016, 0.023, 0.031, 0.039, 0.047, 0.055, 0.063, 0.07, 0.078, 0.086, 0.094, 0.102, 0.109, 0.117, 0.125, 0.133, 0.141, 0.148, 0.156, 0.164, 0.172, 0.18, 0.188, 0.195, 0.203, 0.211, 0.219, 0.227, 0.234, 0.242, 0.25, 0.258, 0.266, 0.273, 0.281, 0.289, 0.297, 0.305, 0.313, 0.32, 0.328, 0.336, 0.344, 0.352, 0.359, 0.367, 0.375, 0.383, 0.391, 0.398, 0.406, 0.414, 0.422, 0.43, 0.438, 0.445, 0.453, 0.461, 0.469, 0.477, 0.484, 0.492, 0.5, 0.508, 0.516, 0.523, 0.531, 0.539, 0.547, 0.555, 0.563, 0.57, 0.578, 0.586, 0.594, 0.602, 0.609, 0.617, 0.625, 0.633, 0.641, 0.648, 0.656, 0.664, 0.672, 0.68, 0.688, 0.695, 0.703, 0.711, 0.719, 0.727, 0.734, 0.742, 0.75, 0.758, 0.766, 0.773, 0.781, 0.789, 0.797, 0.805, 0.813, 0.82, 0.828, 0.836, 0.844, 0.852, 0.859, 0.867, 0.875, 0.883, 0.891, 0.898, 0.906, 0.914, 0.922, 0.93, 0.938, 0.945, 0.953, 0.961, 0.969, 0.977, 0.984, 1.0
 
-;@ args ii,k,k
-opcode LevAmp_v0,0,iiii
-iKnob, iScale, izIn, izOut xin
-iMult = iKnob  ; TODO properly implement logarithmic mapping
-kIn zkr izIn
-zkw kIn*iMult
+giLVLamp ftgen 100, 0, 128, 2, 0.0, 0.008, 0.016, 0.023, 0.031, 0.039, 0.047, 0.055, 0.063, 0.07, 0.078, 0.086, 0.094, 0.102, 0.109, 0.117, 0.125, 0.133, 0.141, 0.148, 0.156, 0.164, 0.172, 0.18, 0.188, 0.195, 0.203, 0.211, 0.219, 0.227, 0.234, 0.242, 0.25, 0.258, 0.266, 0.273, 0.281, 0.289, 0.297, 0.305, 0.313, 0.32, 0.328, 0.336, 0.344, 0.352, 0.359, 0.367, 0.375, 0.383, 0.391, 0.398, 0.406, 0.414, 0.422, 0.43, 0.438, 0.445, 0.453, 0.461, 0.469, 0.477, 0.484, 0.492, 0.5, 0.508, 0.516, 0.523, 0.531, 0.539, 0.547, 0.555, 0.563, 0.57, 0.578, 0.586, 0.594, 0.602, 0.609, 0.617, 0.625, 0.633, 0.641, 0.648, 0.656, 0.664, 0.672, 0.68, 0.688, 0.695, 0.703, 0.711, 0.719, 0.727, 0.734, 0.742, 0.75, 0.758, 0.766, 0.773, 0.781, 0.789, 0.797, 0.805, 0.813, 0.82, 0.828, 0.836, 0.844, 0.852, 0.859, 0.867, 0.875, 0.883, 0.891, 0.898, 0.906, 0.914, 0.922, 0.93, 0.938, 0.945, 0.953, 0.961, 0.969, 0.977, 0.984, 1.0
+
+opcode LevAmp,0,kkkk
+  kValue, kScale, kzIn, kzOut xin
+  kIn zkr kzIn
+  if kScale != 1 goto LinScale
+    kMult table kValue, giCLAEXP
+    goto Out
+  LinScale:
+    kMult table kValue, giLVLamp
+  Out:
+  zkw kIn * kMult, kzOut
 endop
 
 ; --------------------
 ; VOICE AREA
 instr 1
 ; Module    Parameters    Inlets      Outlets
-LevAmp_v0   1.0,0,        1,                0
+LevAmp_v0   64,0,        1,                0
 endin
 
 ; --------------------
