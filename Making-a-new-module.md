@@ -154,23 +154,35 @@ test new module implementation without running local version of the tool.
 The UDO for the module `LevAmp` module can look like this:
 
 ```csound-orc
-;@ map s 2 LVLamp CLAEXP 
-;@ map d BUT002
+;@ map LVLamp CLAEXP 
+;@ map BUT002
 
-;@ args ii,k,k
-opcode LevAmp,0,iiii
-  iKnob, iScale, izIn, izOut xin
-  iMult = iKnob  ; TODO properly implement logarithmic mapping
-  kIn zkr izIn
-  zkw kIn*iMult
+;@ ins k
+;@ outs k
+opcode LevAmp,0,kkkk
+  kValue, kScale, kzIn, kzOut xin
+  kIn zkr kzIn
+  if kScale != 1 goto LinScale
+    kMult table kValue, giCLAEXP
+    goto Out
+  LinScale:
+    kMult table kValue, giLVLamp
+  Out:
+  zkw kIn * kMult, kzOut
 endop
 
-;@ args ii,a,a
-opcode LevAmp,0,iiii
-  iKnob, iScale, izIn, izOut xin
-  iMult = iKnob
-  aIn zar izIn
-  zaw aIn*iMult
+;@ ins a
+;@ outs a
+opcode LevAmp,0,kkkk
+  kValue, kScale, kzIn, kzOut xin
+  aIn zar kzIn
+  if kScale != 1 goto LinScale
+    kMult table kValue, giCLAEXP
+    goto Out
+  LinScale:
+    kMult table kValue, giLVLamp
+  Out:
+  zkw aIn * kMult, kzOut
 endop
 ```
 
@@ -190,27 +202,13 @@ can be of the following types:
   input and output are of the *k-rate* type, adn in the second UDO they are of
   the *a-rate* type. The converter chooses only one UDO for the module depending
   on what types of cables are coming into the module.
-- `;@ map <args>`. The NM stores module parameter values as MIDI values
-  (0..127), which are mapped to something more sensible — like the attack time
-  in milliseconds or the compressor threshold in dB — inside the module itself.
-  The `map` annotations are made to tell the converter what mapping tables
-  should be used in each parameter of this concrete module implementation. The
-  tables are defined in the [value_maps.json] file, which is generated from the
-  [value_maps.ods] LibreOffice spreadsheet. In the example above the mappings
-  correspond to the first and the second parameters of the module: the scaling
-  of the input signal and the `lin-log` scaling switch. The first mapping has
-  the type of `s` (mnemonic is *switch*), and it states that the mapping table
-  used for this module is either `LVLamp` or `CLAEXP`; which one exactly is
-  defined by the value of the parameter `2`. If the second parameter's value is
-  `0`, than the table `LVLamp` is chosen, if the value is `1`, then `CLAEXP`.
-  The second parameter has the type of `d` (mnemonic for *direct*), and it just
-  maps the parameter value using the table `BUT002`. Check the [value_maps.ods]
-  spreadsheet in the `docs` directory to check the available mapping types.
-  Please note, that the module above is simplified for the sake of tutorial and
-  the `CLAEXP` table is not what exactly corresponds for the `lin` scale of the
-  `LevAmp` module: we left a TODO comment in the code to be able to get back to
-  it later on. If you want to precisely simulate the the NMG2 sound you may want
-  to use a table that corresponds the module's parameter values exactly.
+- `;@ map <args>`. The NM stores module parameter values as a 7-bit MIDI values
+  (0..127), which need to be mapped to UDO dependent values — like the attack time
+  in milliseconds or the compressor threshold in dB. We copied (most of) all tables 
+  and put them in the [value_maps.json] file, which is generated from the
+  [value_maps.ods] LibreOffice spreadsheet. If you notice that some table is missing,
+  then you can manually add it there. Check the [value_maps.ods] spreadsheet 
+  in the `docs` directory to check the available mapping tables.
 
 ## Testing the UDO
 
