@@ -5,23 +5,23 @@
 | [`4.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/4.txt) | `Out2` | ```TODO: Source selection. Check FX and BUS numeration in ZAK``` |
 | [`3.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/3.txt) | `Out4` | ```TODO: Source selection. Check FX and BUS numeration in ZAK``` |
 | [`170.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/170.txt) | `In2` | ```TODO: switch inputs``` |
-| [`171.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/171.txt) | `In4` | ```error (171.txt): the number of 'intypes' in UDO is not consistent with the declared annotations``` |
+| [`171.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/171.txt) | `In4` | ```OK``` |
 | [`1.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/1.txt) | `Keyboard` | ```OK``` |
 | [`199.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/199.txt) | `MonoKey` | ```error: no template file for the module with id 199``` |
 | [`30.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/30.txt) | `Device` | ```error: no template file for the module with id 30``` |
 | [`197.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/197.txt) | `status` | ```error: no template file for the module with id 197``` |
-| [`156.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/156.txt) | `NoteDet` | ```error (156.txt, line 1): can't parse the annotation``` |
+| [`156.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/156.txt) | `NoteDet` | ```error (156.txt): according to annotations there should be at least 3 'intypes' in the UDO``` |
 | [`126.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/126.txt) | `Name` | ```error: no template file for the module with id 126``` |
-| [`97.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/97.txt) | `OscA` | ```OK``` |
-| [`7.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/7.txt) | `OscB` | ```OK``` |
-| [`9.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/9.txt) | `OscC` | ```error (9.txt): the number of 'intypes' in UDO is not consistent with the declared annotations``` |
-| [`96.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/96.txt) | `OscD` | ```OK``` |
-| [`183.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/183.txt) | `OscPM` | ```error (183.txt): the number of 'intypes' in UDO is not consistent with the declared annotations``` |
+| [`97.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/97.txt) | `OscA` | ```TODO: part mode needs fixing !``` |
+| [`7.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/7.txt) | `OscB` | ```TODO: needs fixing according to 01 May update``` |
+| [`9.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/9.txt) | `OscC` | ```OK``` |
+| [`96.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/96.txt) | `OscD` | ```TODO: part mode needs fixing``` |
+| [`183.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/183.txt) | `OscPM` | ```OK``` |
 | [`163.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/163.txt) | `OscShpA` | ```error: no template file for the module with id 163``` |
 | [`8.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/8.txt) | `OscShpB` | ```error: no template file for the module with id 8``` |
 | [`164.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/164.txt) | `OscDual` | ```TODO: No PhM for SAW, PWM signals aren't -64..+64, No Soft function``` |
 | [`106.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/106.txt) | `OscNoise` | ```TODO: No Width Modulation```<br>```TODO: No Width Modulation``` |
-| [`31.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/31.txt) | `Noise` | ```error (31.txt): the number of 'intypes' in UDO is not consistent with the declared annotations``` |
+| [`31.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/31.txt) | `Noise` | ```OK``` |
 | [`29.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/29.txt) | `MetNoise` | ```error: no template file for the module with id 29``` |
 | [`196.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/196.txt) | `OscPerc` | ```TODO: Seems to work. Check Decay time``` |
 | [`58.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/58.txt) | `DrumSynth` | ```error: no template file for the module with id 58``` |
@@ -40,7 +40,7 @@
 | [`51.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/51.txt) | `FltNord` | ```error: no template file for the module with id 51``` |
 | [`92.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/92.txt) | `FltClassic` | ```TODO: KBT, Pitch modulation..``` |
 | [`49.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/49.txt) | `FltMulti` | ```error: no template file for the module with id 49``` |
-| [`54.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/54.txt) | `FltStatic` | ```error (54.txt): the number of 'intypes' in UDO is not consistent with the declared annotations``` |
+| [`54.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/54.txt) | `FltStatic` | ```OK``` |
 | [`102.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/102.txt) | `FltPhase` | ```error: no template file for the module with id 102``` |
 | [`162.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/162.txt) | `FltComb` | ```error: no template file for the module with id 162``` |
 | [`125.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/125.txt) | `WahWah` | ```error: no template file for the module with id 125``` |
@@ -48,52 +48,52 @@
 | [`108.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/108.txt) | `Vocoder` | ```error: no template file for the module with id 108``` |
 | [`103.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/103.txt) | `EqPeak` | ```TODO: check if works``` |
 | [`32.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/32.txt) | `Eq2Band` | ```TODO: check if OK``` |
-| [`33.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/33.txt) | `Eq3Band` | ```error (33.txt): the number of 'intypes' in UDO is not consistent with the declared annotations``` |
-| [`172.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/172.txt) | `DlySingleA` | ```error (172.txt): the number of 'intypes' in UDO is not consistent with the declared annotations``` |
-| [`173.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/173.txt) | `DlySingleB` | ```error (173.txt): the number of 'intypes' in UDO is not consistent with the declared annotations``` |
-| [`174.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/174.txt) | `DelayDual` | ```error (174.txt): the number of 'intypes' in UDO is not consistent with the declared annotations``` |
+| [`33.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/33.txt) | `Eq3Band` | ```OK``` |
+| [`172.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/172.txt) | `DlySingleA` | ```error (172.txt): according to annotations there should be at least 2 'intypes' in the UDO``` |
+| [`173.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/173.txt) | `DlySingleB` | ```OK``` |
+| [`174.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/174.txt) | `DelayDual` | ```error (174.txt): non-existent tables are used in the map annotation(s): h``` |
 | [`175.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/175.txt) | `DelayQuad` | ```error (175.txt): non-existent tables are used in the map annotation(s): 10, 10, 10, 10``` |
-| [`181.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/181.txt) | `DlyEight` | ```error (181.txt): the number of 'intypes' in UDO is not consistent with the declared annotations``` |
-| [`179.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/179.txt) | `DlyShiftReg` | ```error (179.txt): the number of 'intypes' in UDO is not consistent with the declared annotations``` |
-| [`178.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/178.txt) | `DlyClock` | ```error (178.txt): the number of 'intypes' in UDO is not consistent with the declared annotations``` |
+| [`181.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/181.txt) | `DlyEight` | ```error (181.txt): according to annotations there should be at least 9 'intypes' in the UDO``` |
+| [`179.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/179.txt) | `DlyShiftReg` | ```error (179.txt): according to annotations there should be at least 10 'intypes' in the UDO``` |
+| [`178.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/178.txt) | `DlyClock` | ```error (178.txt): according to annotations there should be at least 3 'intypes' in the UDO``` |
 | [`176.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/176.txt) | `DelayA` | ```OK``` |
-| [`177.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/177.txt) | `DelayB` | ```error (177.txt): the number of 'intypes' in UDO is not consistent with the declared annotations``` |
+| [`177.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/177.txt) | `DelayB` | ```error (177.txt): non-existent tables are used in the map annotation(s): w``` |
 | [`182.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/182.txt) | `DlyStereo` | ```error (182.txt): non-existent tables are used in the map annotation(s): DLY135, DLY135``` |
 | [`43.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/43.txt) | `Constant` | ```TODO: unipolar/bipolar switch``` |
-| [`188.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/188.txt) | `ConstSwM` | ```error (188.txt): the number of 'intypes' in UDO is not consistent with the declared annotations``` |
-| [`50.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/50.txt) | `ConstSwT` | ```error (50.txt): the number of 'intypes' in UDO is not consistent with the declared annotations``` |
-| [`112.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/112.txt) | `LevAdd` | ```error (112.txt): the number of 'intypes' in UDO is not consistent with the declared annotations``` |
-| [`157.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/157.txt) | `LevConv` | ```error (157.txt): the number of 'intypes' in UDO is not consistent with the declared annotations``` |
+| [`188.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/188.txt) | `ConstSwM` | ```OK``` |
+| [`50.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/50.txt) | `ConstSwT` | ```OK``` |
+| [`112.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/112.txt) | `LevAdd` | ```OK``` |
+| [`157.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/157.txt) | `LevConv` | ```OK``` |
 | [`81.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/81.txt) | `LevAmp` | ```TODO: properly implement logarithmic mapping``` |
-| [`44.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/44.txt) | `LevMult` | ```error (44.txt): the number of 'intypes' in UDO is not consistent with the declared annotations``` |
-| [`117.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/117.txt) | `LevMod` | ```error (117.txt): the number of 'intypes' in UDO is not consistent with the declared annotations``` |
-| [`71.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/71.txt) | `EnvFollow` | ```error (71.txt): the number of 'intypes' in UDO is not consistent with the declared annotations``` |
+| [`44.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/44.txt) | `LevMult` | ```OK``` |
+| [`117.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/117.txt) | `LevMod` | ```error (117.txt): according to annotations there should be at least 4 'intypes' in the UDO``` |
+| [`71.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/71.txt) | `EnvFollow` | ```OK``` |
 | [`189.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/189.txt) | `NoiseGate` | ```error: no template file for the module with id 189``` |
-| [`59.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/59.txt) | `CompLev` | ```error (59.txt): the number of 'intypes' in UDO is not consistent with the declared annotations``` |
-| [`159.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/159.txt) | `CompSig` | ```error (159.txt): the number of 'intypes' in UDO is not consistent with the declared annotations``` |
-| [`128.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/128.txt) | `MinMax` | ```error (128.txt): the number of 'intypes' in UDO is not consistent with the declared annotations``` |
+| [`59.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/59.txt) | `CompLev` | ```OK``` |
+| [`159.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/159.txt) | `CompSig` | ```OK``` |
+| [`128.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/128.txt) | `MinMax` | ```error (128.txt): according to annotations there should be at least 4 'intypes' in the UDO``` |
 | [`195.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/195.txt) | `ModAmt` | ```error: no template file for the module with id 195``` |
-| [`36.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/36.txt) | `swOnOffM` | ```error (36.txt): the number of 'intypes' in UDO is not consistent with the declared annotations``` |
-| [`76.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/76.txt) | `swOnOffT` | ```error (76.txt): the number of 'intypes' in UDO is not consistent with the declared annotations``` |
-| [`187.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/187.txt) | `sw21M` | ```error (187.txt): the number of 'intypes' in UDO is not consistent with the declared annotations``` |
-| [`100.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/100.txt) | `sw21` | ```error (100.txt): the number of 'intypes' in UDO is not consistent with the declared annotations``` |
-| [`79.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/79.txt) | `sw41` | ```error (79.txt): the number of 'intypes' in UDO is not consistent with the declared annotations``` |
-| [`15.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/15.txt) | `Sw81` | ```error (15.txt): the number of 'intypes' in UDO is not consistent with the declared annotations``` |
-| [`186.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/186.txt) | `sw12M` | ```error (186.txt): the number of 'intypes' in UDO is not consistent with the declared annotations``` |
-| [`90.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/90.txt) | `sw12` | ```error (90.txt): the number of 'intypes' in UDO is not consistent with the declared annotations``` |
-| [`88.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/88.txt) | `sw14` | ```error (88.txt): the number of 'intypes' in UDO is not consistent with the declared annotations``` |
-| [`78.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/78.txt) | `sw18` | ```error (78.txt): the number of 'intypes' in UDO is not consistent with the declared annotations``` |
-| [`105.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/105.txt) | `ValSw2` | ```error (105.txt): the number of 'intypes' in UDO is not consistent with the declared annotations``` |
-| [`17.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/17.txt) | `ValSw1` | ```error (17.txt): the number of 'intypes' in UDO is not consistent with the declared annotations``` |
-| [`85.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/85.txt) | `WindSw` | ```error (85.txt): the number of 'intypes' in UDO is not consistent with the declared annotations``` |
-| [`124.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/124.txt) | `Mux81` | ```error (124.txt): the number of 'intypes' in UDO is not consistent with the declared annotations``` |
-| [`21.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/21.txt) | `Mux18` | ```error (21.txt): the number of 'intypes' in UDO is not consistent with the declared annotations``` |
+| [`36.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/36.txt) | `swOnOffM` | ```OK``` |
+| [`76.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/76.txt) | `swOnOffT` | ```OK``` |
+| [`187.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/187.txt) | `sw21M` | ```OK``` |
+| [`100.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/100.txt) | `sw21` | ```OK``` |
+| [`79.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/79.txt) | `sw41` | ```OK``` |
+| [`15.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/15.txt) | `Sw81` | ```OK``` |
+| [`186.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/186.txt) | `sw12M` | ```OK``` |
+| [`90.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/90.txt) | `sw12` | ```OK``` |
+| [`88.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/88.txt) | `sw14` | ```OK``` |
+| [`78.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/78.txt) | `sw18` | ```OK``` |
+| [`105.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/105.txt) | `ValSw2` | ```OK``` |
+| [`17.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/17.txt) | `ValSw1` | ```OK``` |
+| [`85.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/85.txt) | `WindSw` | ```error (85.txt): according to annotations there should be at least 4 'intypes' in the UDO``` |
+| [`124.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/124.txt) | `Mux81` | ```error (124.txt): according to annotations there should be at least 10 'intypes' in the UDO``` |
+| [`21.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/21.txt) | `Mux18` | ```error (21.txt): according to annotations there should be at least 10 'intypes' in the UDO``` |
 | [`60.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/60.txt) | `Mux81X` | ```error: no template file for the module with id 60``` |
-| [`53.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/53.txt) | `sH` | ```error (53.txt): the number of 'intypes' in UDO is not consistent with the declared annotations``` |
-| [`139.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/139.txt) | `TH` | ```error (139.txt): the number of 'intypes' in UDO is not consistent with the declared annotations``` |
-| [`144.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/144.txt) | `seqEvent` | ```error (144.txt): the number of 'intypes' in UDO is not consistent with the declared annotations``` |
+| [`53.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/53.txt) | `sH` | ```error (53.txt): according to annotations there should be at least 3 'intypes' in the UDO``` |
+| [`139.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/139.txt) | `TH` | ```OK``` |
+| [`144.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/144.txt) | `seqEvent` | ```OK``` |
 | [`145.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/145.txt) | `seqVal` | ```error: no template file for the module with id 145``` |
-| [`146.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/146.txt) | `seqLev` | ```error (146.txt): the number of 'intypes' in UDO is not consistent with the declared annotations``` |
+| [`146.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/146.txt) | `seqLev` | ```OK``` |
 | [`121.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/121.txt) | `seqNote` | ```TODO: Randomize and clear -```<br>```TODO: No Rec now```<br>```TODO: Link & Park``` |
 | [`154.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/154.txt) | `seqCtr` | ```error: no template file for the module with id 154``` |
 | [`75.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/75.txt) | `NoteQuant` | ```error: no template file for the module with id 75``` |
@@ -113,10 +113,10 @@
 | [`41.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/41.txt) | `EnvH` | ```TODO: Completed. Needs check for optimization``` |
 | [`55.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/55.txt) | `EnvD` | ```TODO: Completed. Check for optimization``` |
 | [`84.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/84.txt) | `EnvADR` | ```error: no template file for the module with id 84``` |
-| [`46.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/46.txt) | `EnvAHD` | ```error (46.txt): the number of 'intypes' in UDO is not consistent with the declared annotations``` |
+| [`46.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/46.txt) | `EnvAHD` | ```error (46.txt): according to annotations there should be at least 5 'intypes' in the UDO``` |
 | [`119.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/119.txt) | `EnvADDSR` | ```error: no template file for the module with id 119``` |
 | [`52.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/52.txt) | `EnvMulti` | ```error: no template file for the module with id 52``` |
-| [`169.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/169.txt) | `ModAHD` | ```error (169.txt): the number of 'intypes' in UDO is not consistent with the declared annotations``` |
+| [`169.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/169.txt) | `ModAHD` | ```error (169.txt): according to annotations there should be at least 8 'intypes' in the UDO``` |
 | [`23.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/23.txt) | `ModADSR` | ```error: no template file for the module with id 23``` |
 | [`94.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/94.txt) | `stChorus` | ```error: no template file for the module with id 94``` |
 | [`192.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/192.txt) | `Phaser` | ```error: no template file for the module with id 192``` |
@@ -128,43 +128,43 @@
 | [`12.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/12.txt) | `Reverb` | ```error: no template file for the module with id 12``` |
 | [`150.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/150.txt) | `Compress` | ```error: no template file for the module with id 150``` |
 | [`127.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/127.txt) | `FxIn` | ```error: no template file for the module with id 127``` |
-| [`61.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/61.txt) | `Clip` | ```error (61.txt): the number of 'intypes' in UDO is not consistent with the declared annotations``` |
+| [`61.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/61.txt) | `Clip` | ```OK``` |
 | [`62.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/62.txt) | `Overdrive` | ```error: no template file for the module with id 62``` |
 | [`28.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/28.txt) | `saturate` | ```error: no template file for the module with id 28``` |
 | [`34.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/34.txt) | `shpExp` | ```error: no template file for the module with id 34``` |
 | [`74.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/74.txt) | `WaveWrap` | ```error: no template file for the module with id 74``` |
-| [`83.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/83.txt) | `ShpStatic` | ```error (83.txt): the number of 'intypes' in UDO is not consistent with the declared annotations``` |
-| [`82.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/82.txt) | `Rect` | ```error (82.txt): the number of 'intypes' in UDO is not consistent with the declared annotations``` |
+| [`83.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/83.txt) | `ShpStatic` | ```OK``` |
+| [`82.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/82.txt) | `Rect` | ```OK``` |
 | [`184.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/184.txt) | `Mix11A` | ```OK``` |
 | [`185.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/185.txt) | `Mix11S` | ```OK``` |
 | [`194.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/194.txt) | `Mix21A` | ```OK``` |
 | [`66.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/66.txt) | `Mix21B` | ```OK``` |
 | [`193.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/193.txt) | `Mix41A` | ```OK``` |
 | [`19.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/19.txt) | `Mix41B` | ```OK``` |
-| [`123.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/123.txt) | `Mix41C` | ```error (123.txt): non-existent tables are used in the map annotation(s): 10, 10, 10, 10``` |
+| [`123.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/123.txt) | `Mix41C` | ```OK``` |
 | [`140.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/140.txt) | `Mix41S` | ```OK``` |
 | [`116.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/116.txt) | `Mix81A` | ```OK``` |
-| [`40.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/40.txt) | `Mix81B` | ```error (40.txt): non-existent tables are used in the map annotation(s): 10, 10, 10, 10, 10, 10, 10, 10``` |
-| [`161.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/161.txt) | `MixFader` | ```error (161.txt): non-existent tables are used in the map annotation(s): 17, 17, 17, 17, 17, 17, 17, 17``` |
+| [`40.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/40.txt) | `Mix81B` | ```OK``` |
+| [`161.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/161.txt) | `MixFader` | ```OK``` |
 | [`48.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/48.txt) | `MixStereo` | ```OK``` |
 | [`47.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/47.txt) | `Pan` | ```OK``` |
 | [`18.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/18.txt) | `XFade` | ```OK``` |
-| [`113.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/113.txt) | `Fade1` | ```error (113.txt): the number of 'intypes' in UDO is not consistent with the declared annotations``` |
-| [`114.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/114.txt) | `Fade2` | ```error (114.txt): the number of 'intypes' in UDO is not consistent with the declared annotations``` |
-| [`64.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/64.txt) | `Gate` | ```error (64.txt): the number of 'intypes' in UDO is not consistent with the declared annotations``` |
-| [`5.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/5.txt) | `Invert` | ```error (5.txt): the number of 'intypes' in UDO is not consistent with the declared annotations``` |
-| [`91.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/91.txt) | `FlipFlop` | ```error (91.txt): the number of 'intypes' in UDO is not consistent with the declared annotations``` |
-| [`69.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/69.txt) | `ClkDiv` | ```error (69.txt): the number of 'intypes' in UDO is not consistent with the declared annotations``` |
-| [`38.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/38.txt) | `Pulse` | ```error (38.txt): the number of 'intypes' in UDO is not consistent with the declared annotations``` |
+| [`113.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/113.txt) | `Fade1` | ```OK``` |
+| [`114.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/114.txt) | `Fade2` | ```OK``` |
+| [`64.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/64.txt) | `Gate` | ```error (64.txt): according to annotations there should be at least 6 'intypes' in the UDO``` |
+| [`5.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/5.txt) | `Invert` | ```error (5.txt): according to annotations there should be at least 4 'intypes' in the UDO``` |
+| [`91.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/91.txt) | `FlipFlop` | ```error (91.txt): according to annotations there should be at least 5 'intypes' in the UDO``` |
+| [`69.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/69.txt) | `ClkDiv` | ```error (69.txt): according to annotations there should be at least 3 'intypes' in the UDO``` |
+| [`38.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/38.txt) | `Pulse` | ```OK``` |
 | [`42.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/42.txt) | `Delay` | ```error (42.txt): non-existent tables are used in the map annotation(s): x``` |
-| [`86.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/86.txt) | `8Counter` | ```error (86.txt): the number of 'intypes' in UDO is not consistent with the declared annotations``` |
-| [`130.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/130.txt) | `BinCounter` | ```error (130.txt): the number of 'intypes' in UDO is not consistent with the declared annotations``` |
-| [`131.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/131.txt) | `ADConv` | ```error (131.txt): the number of 'intypes' in UDO is not consistent with the declared annotations``` |
-| [`132.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/132.txt) | `DAConv` | ```error (132.txt): the number of 'intypes' in UDO is not consistent with the declared annotations``` |
+| [`86.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/86.txt) | `8Counter` | ```error (86.txt): according to annotations there should be at least 10 'intypes' in the UDO``` |
+| [`130.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/130.txt) | `BinCounter` | ```error (130.txt): according to annotations there should be at least 10 'intypes' in the UDO``` |
+| [`131.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/131.txt) | `ADConv` | ```error (131.txt): according to annotations there should be at least 9 'intypes' in the UDO``` |
+| [`132.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/132.txt) | `DAConv` | ```error (132.txt): according to annotations there should be at least 8 'intypes' in the UDO``` |
 | [`141.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/141.txt) | `CtrlSend` | ```TODO: Done. Except This,SlotA-D``` |
 | [`142.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/142.txt) | `PCSend` | ```TODO: Done. Except This,SlotA-D``` |
-| [`143.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/143.txt) | `NoteSend` | ```error (143.txt): the number of 'intypes' in UDO is not consistent with the declared annotations``` |
-| [`147.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/147.txt) | `CtrlRcv` | ```error (147.txt): the number of 'intypes' in UDO is not consistent with the declared annotations``` |
-| [`148.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/148.txt) | `NoteRcv` | ```error (148.txt): the number of 'intypes' in UDO is not consistent with the declared annotations``` |
+| [`143.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/143.txt) | `NoteSend` | ```OK``` |
+| [`147.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/147.txt) | `CtrlRcv` | ```OK``` |
+| [`148.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/148.txt) | `NoteRcv` | ```OK``` |
 | [`149.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/149.txt) | `NoteZone` | ```error: no template file for the module with id 149``` |
 | [`57.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/57.txt) | `Automate` | ```error: no template file for the module with id 57``` |
