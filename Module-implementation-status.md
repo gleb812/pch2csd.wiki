@@ -152,7 +152,7 @@
 | [`113.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/113.txt) | `Fade1` | ```OK``` |
 | [`114.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/114.txt) | `Fade2` | ```OK``` |
 | [`64.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/64.txt) | `Gate` | ```error (64.txt): according to annotations there should be at least 6 'intypes' in the UDO``` |
-| [`5.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/5.txt) | `Invert` | ```error (5.txt): according to annotations there should be at least 4 'intypes' in the UDO``` |
+| [`5.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/5.txt) | `Invert` | ```OK``` |
 | [`91.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/91.txt) | `FlipFlop` | ```error (91.txt): according to annotations there should be at least 5 'intypes' in the UDO``` |
 | [`69.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/69.txt) | `ClkDiv` | ```error (69.txt): according to annotations there should be at least 3 'intypes' in the UDO``` |
 | [`38.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/38.txt) | `Pulse` | ```OK``` |
