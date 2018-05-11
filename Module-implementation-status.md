@@ -157,7 +157,7 @@
 | [`69.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/69.txt) | `ClkDiv` | ```error (69.txt): according to annotations there should be at least 3 'intypes' in the UDO``` |
 | [`38.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/38.txt) | `Pulse` | ```OK``` |
 | [`42.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/42.txt) | `Delay` | ```error (42.txt): non-existent tables are used in the map annotation(s): x``` |
-| [`86.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/86.txt) | `8Counter` | ```error (86.txt): according to annotations there should be at least 10 'intypes' in the UDO``` |
+| [`86.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/86.txt) | `8Counter` | ```OK``` |
 | [`130.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/130.txt) | `BinCounter` | ```error (130.txt): according to annotations there should be at least 10 'intypes' in the UDO``` |
 | [`131.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/131.txt) | `ADConv` | ```error (131.txt): according to annotations there should be at least 9 'intypes' in the UDO``` |
 | [`132.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/132.txt) | `DAConv` | ```error (132.txt): according to annotations there should be at least 8 'intypes' in the UDO``` |
