@@ -160,7 +160,7 @@
 | [`86.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/86.txt) | `8Counter` | ```OK``` |
 | [`130.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/130.txt) | `BinCounter` | ```error (130.txt): according to annotations there should be at least 10 'intypes' in the UDO``` |
 | [`131.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/131.txt) | `ADConv` | ```error (131.txt): according to annotations there should be at least 9 'intypes' in the UDO``` |
-| [`132.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/132.txt) | `DAConv` | ```error (132.txt): according to annotations there should be at least 8 'intypes' in the UDO``` |
+| [`132.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/132.txt) | `DAConv` | ```OK``` |
 | [`141.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/141.txt) | `CtrlSend` | ```TODO: Done. Except This,SlotA-D``` |
 | [`142.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/142.txt) | `PCSend` | ```TODO: Done. Except This,SlotA-D``` |
 | [`143.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/143.txt) | `NoteSend` | ```OK``` |
