@@ -59,7 +59,7 @@
 | [`176.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/176.txt) | `DelayA` | ```OK``` |
 | [`177.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/177.txt) | `DelayB` | ```error (177.txt): non-existent tables are used in the map annotation(s): w``` |
 | [`182.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/182.txt) | `DlyStereo` | ```error (182.txt): non-existent tables are used in the map annotation(s): DLY135, DLY135``` |
-| [`43.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/43.txt) | `Constant` | ```TODO: unipolar/bipolar switch``` |
+| [`43.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/43.txt) | `Constant` | ```OK``` |
 | [`188.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/188.txt) | `ConstSwM` | ```OK``` |
 | [`50.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/50.txt) | `ConstSwT` | ```OK``` |
 | [`112.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/112.txt) | `LevAdd` | ```OK``` |
