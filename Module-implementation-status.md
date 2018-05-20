@@ -154,7 +154,7 @@
 | [`64.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/64.txt) | `Gate` | ```OK``` |
 | [`5.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/5.txt) | `Invert` | ```OK``` |
 | [`91.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/91.txt) | `FlipFlop` | ```TODO: Time of flip & flop needs checking!``` |
-| [`69.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/69.txt) | `ClkDiv` | ```error (69.txt): according to annotations there should be at least 3 'intypes' in the UDO``` |
+| [`69.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/69.txt) | `ClkDiv` | ```OK``` |
 | [`38.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/38.txt) | `Pulse` | ```TODO: only first range by now```<br>```TODO: only first range by now``` |
 | [`42.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/42.txt) | `Delay` | ```error (42.txt): non-existent tables are used in the map annotation(s): x``` |
 | [`86.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/86.txt) | `E8Counter` | ```OK``` |
