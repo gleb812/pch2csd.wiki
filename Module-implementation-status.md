@@ -10,7 +10,7 @@
 | [`199.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/199.txt) | `MonoKey` | ```error: no template file for the module with id 199``` |
 | [`30.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/30.txt) | `Device` | ```error: no template file for the module with id 30``` |
 | [`197.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/197.txt) | `status` | ```error: no template file for the module with id 197``` |
-| [`156.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/156.txt) | `NoteDet` | ```error (156.txt): according to annotations there should be at least 3 'intypes' in the UDO``` |
+| [`156.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/156.txt) | `NoteDet` | ```TODO: Check me!``` |
 | [`126.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/126.txt) | `Name` | ```error: no template file for the module with id 126``` |
 | [`97.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/97.txt) | `OscA` | ```TODO: part mode needs fixing !``` |
 | [`7.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/7.txt) | `OscB` | ```TODO: needs fixing according to 01 May update``` |
@@ -35,7 +35,7 @@
 | [`206.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/206.txt) | `RndClkB` | ```error: no template file for the module with id 206``` |
 | [`205.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/205.txt) | `RndTrig` | ```error: no template file for the module with id 205``` |
 | [`208.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/208.txt) | `RndPattern` | ```error: no template file for the module with id 208``` |
-| [`87.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/87.txt) | `FltLP` | ```error (87.txt, line 7): can't parse the annotation``` |
+| [`87.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/87.txt) | `FltLP` | ```TODO: needs table mapping new style``` |
 | [`134.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/134.txt) | `FltHP` | ```OK``` |
 | [`51.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/51.txt) | `FltNord` | ```error: no template file for the module with id 51``` |
 | [`92.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/92.txt) | `FltClassic` | ```TODO: KBT, Pitch modulation..``` |
@@ -49,13 +49,13 @@
 | [`103.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/103.txt) | `EqPeak` | ```TODO: check if works``` |
 | [`32.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/32.txt) | `Eq2Band` | ```TODO: check if OK``` |
 | [`33.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/33.txt) | `Eq3Band` | ```OK``` |
-| [`172.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/172.txt) | `DlySingleA` | ```error (172.txt): according to annotations there should be at least 2 'intypes' in the UDO``` |
+| [`172.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/172.txt) | `DlySingleA` | ```OK``` |
 | [`173.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/173.txt) | `DlySingleB` | ```OK``` |
-| [`174.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/174.txt) | `DelayDual` | ```error (174.txt): non-existent tables are used in the map annotation(s): h``` |
-| [`175.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/175.txt) | `DelayQuad` | ```error (175.txt): non-existent tables are used in the map annotation(s): 10, 10, 10, 10``` |
-| [`181.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/181.txt) | `DlyEight` | ```error (181.txt): according to annotations there should be at least 9 'intypes' in the UDO``` |
-| [`179.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/179.txt) | `DlyShiftReg` | ```error (179.txt): according to annotations there should be at least 10 'intypes' in the UDO``` |
-| [`178.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/178.txt) | `DlyClock` | ```error (178.txt): according to annotations there should be at least 3 'intypes' in the UDO``` |
+| [`174.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/174.txt) | `DelayDual` | ```OK``` |
+| [`175.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/175.txt) | `DelayQuad` | ```OK``` |
+| [`181.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/181.txt) | `DlyEight` | ```OK``` |
+| [`179.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/179.txt) | `DlyShiftReg` | ```OK``` |
+| [`178.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/178.txt) | `DlyClock` | ```OK``` |
 | [`176.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/176.txt) | `DelayA` | ```OK``` |
 | [`177.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/177.txt) | `DelayB` | ```error (177.txt): non-existent tables are used in the map annotation(s): w``` |
 | [`182.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/182.txt) | `DlyStereo` | ```error (182.txt): non-existent tables are used in the map annotation(s): DLY135, DLY135``` |
