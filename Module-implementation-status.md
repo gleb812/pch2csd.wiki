@@ -78,7 +78,7 @@
 | [`187.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/187.txt) | `sw21M` | ```OK``` |
 | [`100.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/100.txt) | `sw21` | ```OK``` |
 | [`79.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/79.txt) | `sw41` | ```OK``` |
-| [`15.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/15.txt) | `Sw81` | ```error (15.txt): UDO variants have different number of intypes``` |
+| [`15.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/15.txt) | `Sw81` | ```error (15.txt): according to annotations there should be at least 10 'intypes' in the UDO``` |
 | [`186.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/186.txt) | `sw12M` | ```OK``` |
 | [`90.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/90.txt) | `sw12` | ```OK``` |
 | [`88.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/88.txt) | `sw14` | ```OK``` |
