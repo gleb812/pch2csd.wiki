@@ -29,8 +29,8 @@
 | [`180.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/180.txt) | `Operator` | ```error: no template file for the module with id 180``` |
 | [`165.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/165.txt) | `DXRouter` | ```error: no template file for the module with id 165``` |
 | [`27.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/27.txt) | `OscMaster` | ```error: no template file for the module with id 27``` |
-| [`200.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/200.txt) | `RandomA` | ```OK``` |
-| [`202.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/202.txt) | `RandomB` | ```error: no template file for the module with id 202``` |
+| [`200.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/200.txt) | `RandomA` | ```TODO: env is exp, but should be more like sigmoid, also check param order!``` |
+| [`202.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/202.txt) | `RandomB` | ```TODO: env is exp, but should be more like sigmoid, also check param order!``` |
 | [`204.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/204.txt) | `RndClkA` | ```error: no template file for the module with id 204``` |
 | [`206.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/206.txt) | `RndClkB` | ```error: no template file for the module with id 206``` |
 | [`205.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/205.txt) | `RndTrig` | ```error: no template file for the module with id 205``` |
