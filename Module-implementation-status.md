@@ -7,7 +7,7 @@
 | [`170.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/170.txt) | `In2` | ```TODO: switch inputs``` |
 | [`171.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/171.txt) | `In4` | ```OK``` |
 | [`1.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/1.txt) | `Keyboard` | ```OK``` |
-| [`199.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/199.txt) | `MonoKey` | ```error: no template file for the module with id 199``` |
+| [`199.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/199.txt) | `MonoKey` | ```OK``` |
 | [`30.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/30.txt) | `Device` | ```error: no template file for the module with id 30``` |
 | [`197.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/197.txt) | `status` | ```error: no template file for the module with id 197``` |
 | [`156.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/156.txt) | `NoteDet` | ```TODO: Check me!``` |
