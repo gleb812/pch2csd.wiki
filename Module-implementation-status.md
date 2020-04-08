@@ -128,7 +128,7 @@
 | [`12.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/12.txt) | `Reverb` | ```error: no template file for the module with id 12``` |
 | [`150.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/150.txt) | `Compress` | ```error: no template file for the module with id 150``` |
 | [`127.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/127.txt) | `FxIn` | ```error: no template file for the module with id 127``` |
-| [`61.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/61.txt) | `Clip` | ```OK``` |
+| [`61.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/61.txt) | `Clip` | ```TODO: check modulation``` |
 | [`62.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/62.txt) | `Overdrive` | ```error: no template file for the module with id 62``` |
 | [`28.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/28.txt) | `saturate` | ```error: no template file for the module with id 28``` |
 | [`34.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/34.txt) | `shpExp` | ```error: no template file for the module with id 34``` |
