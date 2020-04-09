@@ -13,8 +13,8 @@
 | [`156.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/156.txt) | `NoteDet` | ```TODO: Check me!``` |
 | [`126.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/126.txt) | `Name` | ```error: no template file for the module with id 126``` |
 | [`97.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/97.txt) | `OscA` | ```TODO: check part mode``` |
-| [`7.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/7.txt) | `OscB` | ```TODO: needs fixing according to 01 May update``` |
-| [`9.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/9.txt) | `OscC` | ```OK``` |
+| [`7.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/7.txt) | `OscB` | ```TODO: needs Part fix``` |
+| [`9.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/9.txt) | `OscC` | ```TODO: Part mode must be copied from OscA``` |
 | [`96.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/96.txt) | `OscD` | ```TODO: part mode needs fixing``` |
 | [`183.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/183.txt) | `OscPM` | ```OK``` |
 | [`163.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/163.txt) | `OscShpA` | ```error: no template file for the module with id 163``` |
