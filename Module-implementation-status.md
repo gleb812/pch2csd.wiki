@@ -122,7 +122,7 @@
 | [`192.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/192.txt) | `Phaser` | ```error: no template file for the module with id 192``` |
 | [`89.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/89.txt) | `Flanger` | ```OK``` |
 | [`118.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/118.txt) | `Digitizer` | ```error: no template file for the module with id 118``` |
-| [`98.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/98.txt) | `FreqShift` | ```error: no template file for the module with id 98``` |
+| [`98.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/98.txt) | `FreqShift` | ```TODO: check if works + NM is dirtier``` |
 | [`167.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/167.txt) | `PShift` | ```error: no template file for the module with id 167``` |
 | [`63.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/63.txt) | `scratch` | ```error: no template file for the module with id 63``` |
 | [`12.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/12.txt) | `Reverb` | ```error: no template file for the module with id 12``` |
