@@ -64,14 +64,14 @@
 | [`50.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/50.txt) | `ConstSwT` | ```OK``` |
 | [`112.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/112.txt) | `LevAdd` | ```OK``` |
 | [`157.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/157.txt) | `LevConv` | ```OK``` |
-| [`81.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/81.txt) | `LevAmp` | ```TODO: properly implement logarithmic mapping``` |
+| [`81.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/81.txt) | `LevAmp` | ```OK``` |
 | [`44.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/44.txt) | `LevMult` | ```OK``` |
 | [`117.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/117.txt) | `LevMod` | ```error (117.txt): according to annotations there should be at least 4 'intypes' in the UDO``` |
 | [`71.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/71.txt) | `EnvFollow` | ```OK``` |
 | [`189.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/189.txt) | `NoiseGate` | ```error: no template file for the module with id 189``` |
 | [`59.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/59.txt) | `CompLev` | ```OK``` |
 | [`159.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/159.txt) | `CompSig` | ```OK``` |
-| [`128.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/128.txt) | `MinMax` | ```error (128.txt): according to annotations there should be at least 4 'intypes' in the UDO``` |
+| [`128.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/128.txt) | `MinMax` | ```OK``` |
 | [`195.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/195.txt) | `ModAmt` | ```error: no template file for the module with id 195``` |
 | [`36.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/36.txt) | `swOnOffM` | ```OK``` |
 | [`76.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/76.txt) | `swOnOffT` | ```OK``` |
