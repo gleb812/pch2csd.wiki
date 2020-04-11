@@ -68,7 +68,7 @@
 | [`44.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/44.txt) | `LevMult` | ```OK``` |
 | [`117.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/117.txt) | `LevMod` | ```error (117.txt): according to annotations there should be at least 4 'intypes' in the UDO``` |
 | [`71.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/71.txt) | `EnvFollow` | ```OK``` |
-| [`189.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/189.txt) | `NoiseGate` | ```error: no template file for the module with id 189``` |
+| [`189.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/189.txt) | `NoiseGate` | ```OK``` |
 | [`59.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/59.txt) | `CompLev` | ```OK``` |
 | [`159.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/159.txt) | `CompSig` | ```OK``` |
 | [`128.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/128.txt) | `MinMax` | ```OK``` |
