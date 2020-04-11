@@ -83,8 +83,8 @@
 | [`90.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/90.txt) | `sw12` | ```OK``` |
 | [`88.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/88.txt) | `sw14` | ```OK``` |
 | [`78.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/78.txt) | `sw18` | ```OK``` |
-| [`105.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/105.txt) | `ValSw2` | ```OK``` |
-| [`17.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/17.txt) | `ValSw1` | ```OK``` |
+| [`105.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/105.txt) | `ValSw2` | ```TODO: check values 1/ 128 / ..``` |
+| [`17.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/17.txt) | `ValSw1` | ```TODO: check values 1/ 128 / ..``` |
 | [`85.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/85.txt) | `WindSw` | ```error (85.txt): according to annotations there should be at least 4 'intypes' in the UDO``` |
 | [`124.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/124.txt) | `Mux81` | ```error (124.txt): according to annotations there should be at least 10 'intypes' in the UDO``` |
 | [`21.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/21.txt) | `Mux18` | ```error (21.txt): according to annotations there should be at least 10 'intypes' in the UDO``` |
