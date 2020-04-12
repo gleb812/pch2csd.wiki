@@ -72,7 +72,7 @@
 | [`59.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/59.txt) | `CompLev` | ```OK``` |
 | [`159.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/159.txt) | `CompSig` | ```OK``` |
 | [`128.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/128.txt) | `MinMax` | ```OK``` |
-| [`195.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/195.txt) | `ModAmt` | ```error: no template file for the module with id 195``` |
+| [`195.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/195.txt) | `ModAmt` | ```OK``` |
 | [`36.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/36.txt) | `swOnOffM` | ```OK``` |
 | [`76.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/76.txt) | `swOnOffT` | ```OK``` |
 | [`187.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/187.txt) | `sw21M` | ```OK``` |
