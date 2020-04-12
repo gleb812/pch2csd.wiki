@@ -66,7 +66,7 @@
 | [`157.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/157.txt) | `LevConv` | ```OK``` |
 | [`81.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/81.txt) | `LevAmp` | ```OK``` |
 | [`44.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/44.txt) | `LevMult` | ```OK``` |
-| [`117.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/117.txt) | `LevMod` | ```error (117.txt): according to annotations there should be at least 4 'intypes' in the UDO``` |
+| [`117.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/117.txt) | `LevMod` | ```OK``` |
 | [`71.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/71.txt) | `EnvFollow` | ```OK``` |
 | [`189.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/189.txt) | `NoiseGate` | ```OK``` |
 | [`59.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/59.txt) | `CompLev` | ```OK``` |
