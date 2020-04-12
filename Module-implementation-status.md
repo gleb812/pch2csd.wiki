@@ -161,7 +161,7 @@
 | [`130.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/130.txt) | `BinCounter` | ```OK``` |
 | [`131.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/131.txt) | `ADConv` | ```OK``` |
 | [`132.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/132.txt) | `DAConv` | ```OK``` |
-| [`141.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/141.txt) | `CtrlSend` | ```TODO: Done. Except This,SlotA-D``` |
+| [`141.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/141.txt) | `CtrlSend` | ```TODO: CHECK modulation lev``` |
 | [`142.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/142.txt) | `PCSend` | ```TODO: CHECK modulation lev``` |
 | [`143.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/143.txt) | `NoteSend` | ```TODO: check mod levels``` |
 | [`147.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/147.txt) | `CtrlRcv` | ```OK``` |
