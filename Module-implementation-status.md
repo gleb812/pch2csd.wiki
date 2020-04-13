@@ -167,4 +167,4 @@
 | [`147.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/147.txt) | `CtrlRcv` | ```OK``` |
 | [`148.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/148.txt) | `NoteRcv` | ```OK``` |
 | [`149.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/149.txt) | `NoteZone` | ```OK``` |
-| [`57.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/57.txt) | `Automate` | ```TODO: strong check and ECHO``` |
+| [`57.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/57.txt) | `Automate` | ```OK``` |
