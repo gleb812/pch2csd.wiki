@@ -2,8 +2,8 @@
 
 | Template | Module name | Status |
 |----------|-------------|--------|
-| [`4.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/4.txt) | `Out2` | ```TODO: Source selection. Check FX and BUS numeration in ZAK``` |
-| [`3.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/3.txt) | `Out4` | ```TODO: Source selection. Check FX and BUS numeration in ZAK``` |
+| [`4.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/4.txt) | `Out2` | ```OK``` |
+| [`3.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/3.txt) | `Out4` | ```OK``` |
 | [`170.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/170.txt) | `In2` | ```TODO: switch inputs``` |
 | [`171.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/171.txt) | `In4` | ```OK``` |
 | [`1.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/1.txt) | `Keyboard` | ```OK``` |
