@@ -18,7 +18,7 @@
 | [`96.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/96.txt) | `OscD` | ```TODO: part mode needs fixing``` |
 | [`183.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/183.txt) | `OscPM` | ```OK``` |
 | [`163.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/163.txt) | `OscShpA` | ```error: no template file for the module with id 163``` |
-| [`8.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/8.txt) | `OscShpB` | ```error: no template file for the module with id 8``` |
+| [`8.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/8.txt) | `OscShpB` | ```TODO: Part mode must be copied from OscA```<br>```TODO: Part mode must be copied from OscA``` |
 | [`164.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/164.txt) | `OscDual` | ```TODO: No PhM for SAW, PWM signals aren't -64..+64, No Soft function``` |
 | [`106.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/106.txt) | `OscNoise` | ```TODO: No Width Modulation```<br>```TODO: No Width Modulation``` |
 | [`31.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/31.txt) | `Noise` | ```OK``` |
