@@ -24,7 +24,7 @@
 | [`31.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/31.txt) | `Noise` | ```OK``` |
 | [`29.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/29.txt) | `MetNoise` | ```error: no template file for the module with id 29``` |
 | [`196.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/196.txt) | `OscPerc` | ```TODO: Seems to work. Check Decay time``` |
-| [`58.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/58.txt) | `DrumSynth` | ```error: no template file for the module with id 58``` |
+| [`58.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/58.txt) | `DrumSynth` | ```TODO: Sweeps``` |
 | [`13.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/13.txt) | `OscString` | ```error: no template file for the module with id 13``` |
 | [`180.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/180.txt) | `Operator` | ```error: no template file for the module with id 180``` |
 | [`165.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/165.txt) | `DXRouter` | ```error: no template file for the module with id 165``` |
