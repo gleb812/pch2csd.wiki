@@ -1,6 +1,6 @@
 ## Preparation
 
-Clone wiki alongside the main project repository:
+Clone the wiki alongside the main project repository:
 
 ```
 git clone git@github.com:gleb812/pch2csd.wiki.git
