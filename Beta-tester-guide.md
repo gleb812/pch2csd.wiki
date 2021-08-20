@@ -52,7 +52,7 @@ Then try to wrap your pch2 file into csd file simply typing
 pch2csd your_patch_file.pch2
 This will result into creating of your_patch_file.pch2.csd file.
 In case you want to render it into a wav file without playing it in RT please find the following lines in the end of the csd:
-i3 0 [60*24*7] etc and substitute them for i3 0 10, where 10 is 10 secs duration of your file. Thus in case you want to get 1 minute of your patch sound, use i3 0 60.
+i3 0 [60 * 24 * 7] etc and substitute them for i3 0 10, where 10 is 10 secs duration of your file. Thus in case you want to get 1 minute of your patch sound, use i3 0 60.
 When rendering, check the line overall amps in the Csound output. In case you have zeroes there, it means something went wrong and there is just silence. 
 
 
