@@ -92,10 +92,10 @@
 | [`53.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/53.txt) | `sH` | ```error (53.txt): according to annotations there should be at least 3 'intypes' in the UDO``` |
 | [`139.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/139.txt) | `TH` | ```TODO: what is LOW level?``` |
 | [`144.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/144.txt) | `seqEvent` | ```OK``` |
-| [`145.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/145.txt) | `seqVal` | ```error: no template file for the module with id 145``` |
+| [`145.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/145.txt) | `seqVal` | ```OK``` |
 | [`146.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/146.txt) | `seqLev` | ```OK``` |
-| [`121.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/121.txt) | `seqNote` | ```TODO: Randomize and clear -```<br>```TODO: No Rec now```<br>```TODO: Link & Park``` |
-| [`154.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/154.txt) | `seqCtr` | ```error: no template file for the module with id 154``` |
+| [`121.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/121.txt) | `seqNote` | ```OK``` |
+| [`154.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/154.txt) | `seqCtr` | ```OK``` |
 | [`75.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/75.txt) | `NoteQuant` | ```error: no template file for the module with id 75``` |
 | [`152.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/152.txt) | `KeyQuant` | ```error: no template file for the module with id 152``` |
 | [`22.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/22.txt) | `PartQuant` | ```error: no template file for the module with id 22``` |
@@ -121,7 +121,7 @@
 | [`94.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/94.txt) | `stChorus` | ```error: no template file for the module with id 94``` |
 | [`192.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/192.txt) | `Phaser` | ```error: no template file for the module with id 192``` |
 | [`89.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/89.txt) | `Flanger` | ```OK``` |
-| [`118.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/118.txt) | `Digitizer` | ```error: no template file for the module with id 118``` |
+| [`118.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/118.txt) | `Digitizer` | ```OK``` |
 | [`98.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/98.txt) | `FreqShift` | ```TODO: check if works + NM is dirtier``` |
 | [`167.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/167.txt) | `PShift` | ```error: no template file for the module with id 167``` |
 | [`63.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/63.txt) | `scratch` | ```error: no template file for the module with id 63``` |
