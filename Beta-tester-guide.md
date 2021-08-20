@@ -15,6 +15,7 @@ In most cases you would like to hear the result and compare with the original, s
 1. Be sure that your speakers are switched on
 2. Open your terminal and run csound command to be sure that your local Csound copy is running
 3. Create 1.orc file
+
 `sr = 44100`
 
 `ksmps = 16`
@@ -29,6 +30,7 @@ In most cases you would like to hear the result and compare with the original, s
 `endin`
 
 and 1.sco file
+
 `i1 0 5`
 
 Then, having them both in the directory run 
