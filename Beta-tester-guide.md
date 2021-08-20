@@ -45,7 +45,7 @@ where `test.wav` will be the output audio file. So even if you have no sound fro
 ## Nord G2 patches preparation
 For more details on programming NM2 please refer to [manual](https://www.nordkeyboards.com/sites/default/files/files/downloads/manuals/nord-modular-G2/Nord%20Modular%20G2%20English%20User%20Manual%20v1.4%20Edition%201.4x.pdf). The tons of interesting patches can be found on electro-music [forum](https://electro-music.com/forum/forum-44.html). We kindly ask you to start from some simple patches first. 
 
-## The testing
+# The testing
 First you need to be sure that the pch2csd utility is OK with the contents of your patch.
 Run `pch2csd -p your_patch_file.pch2` to be sure that all modules are presented. Please report an issue if some module returns error code!
 Then try to wrap your pch2 file into csd file simply typing
