@@ -23,7 +23,7 @@
 | [`106.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/106.txt) | `OscNoise` | ```TODO: No Width Modulation``` |
 | [`31.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/31.txt) | `Noise` | ```OK``` |
 | [`29.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/29.txt) | `MetNoise` | ```error: no template file for the module with id 29``` |
-| [`196.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/196.txt) | `OscPerc` | ```TODO: Check Decay time``` |
+| [`196.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/196.txt) | `OscPerc` | ```error (196.txt): in polymorphic modules, all opcodes must have 'ins' and/or 'outs' annotation```<br>```TODO: Check Decay time``` |
 | [`58.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/58.txt) | `DrumSynth` | ```TODO: Sweeps``` |
 | [`13.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/13.txt) | `OscString` | ```error: no template file for the module with id 13``` |
 | [`180.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/180.txt) | `Operator` | ```error: no template file for the module with id 180``` |
@@ -43,7 +43,7 @@
 | [`54.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/54.txt) | `FltStatic` | ```OK``` |
 | [`102.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/102.txt) | `FltPhase` | ```error: no template file for the module with id 102``` |
 | [`162.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/162.txt) | `FltComb` | ```error: no template file for the module with id 162``` |
-| [`125.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/125.txt) | `WahWah` | ```error: no template file for the module with id 125``` |
+| [`125.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/125.txt) | `WahWah` | ```OK``` |
 | [`45.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/45.txt) | `FltVoice` | ```error: no template file for the module with id 45``` |
 | [`108.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/108.txt) | `Vocoder` | ```error: no template file for the module with id 108``` |
 | [`103.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/103.txt) | `EqPeak` | ```TODO: check if works``` |
@@ -96,10 +96,10 @@
 | [`146.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/146.txt) | `seqLev` | ```OK``` |
 | [`121.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/121.txt) | `seqNote` | ```OK``` |
 | [`154.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/154.txt) | `seqCtr` | ```OK``` |
-| [`75.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/75.txt) | `NoteQuant` | ```error: no template file for the module with id 75``` |
+| [`75.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/75.txt) | `NoteQuant` | ```OK``` |
 | [`152.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/152.txt) | `KeyQuant` | ```error: no template file for the module with id 152``` |
 | [`22.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/22.txt) | `PartQuant` | ```error: no template file for the module with id 22``` |
-| [`72.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/72.txt) | `NoteScaler` | ```error: no template file for the module with id 72``` |
+| [`72.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/72.txt) | `NoteScaler` | ```OK``` |
 | [`158.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/158.txt) | `Glide` | ```error: no template file for the module with id 158``` |
 | [`198.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/198.txt) | `PitchTrack` | ```error: no template file for the module with id 198``` |
 | [`160.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/160.txt) | `ZeroCnt` | ```error: no template file for the module with id 160``` |
@@ -109,7 +109,7 @@
 | [`24.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/24.txt) | `LfoC` | ```OK``` |
 | [`25.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/25.txt) | `LfoShpA` | ```error: no template file for the module with id 25``` |
 | [`68.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/68.txt) | `ClkGen` | ```OK``` |
-| [`20.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/20.txt) | `EnvADSR` | ```TODO: Completed. Check for optimization (if u can)``` |
+| [`20.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/20.txt) | `EnvADSR` | ```error (20.txt): in polymorphic modules, all opcodes must have 'ins' and/or 'outs' annotation``` |
 | [`41.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/41.txt) | `EnvH` | ```TODO: Completed. Needs check for optimization``` |
 | [`55.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/55.txt) | `EnvD` | ```TODO: Completed. Check for optimization``` |
 | [`84.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/84.txt) | `EnvADR` | ```error: no template file for the module with id 84``` |
@@ -121,7 +121,7 @@
 | [`94.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/94.txt) | `stChorus` | ```error: no template file for the module with id 94``` |
 | [`192.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/192.txt) | `Phaser` | ```error: no template file for the module with id 192``` |
 | [`89.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/89.txt) | `Flanger` | ```OK``` |
-| [`118.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/118.txt) | `Digitizer` | ```OK``` |
+| [`118.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/118.txt) | `Digitizer` | ```TODO: sample rate change is slightly different``` |
 | [`98.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/98.txt) | `FreqShift` | ```TODO: check if works + NM is dirtier``` |
 | [`167.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/167.txt) | `PShift` | ```error: no template file for the module with id 167``` |
 | [`63.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/63.txt) | `scratch` | ```error: no template file for the module with id 63``` |
@@ -130,7 +130,7 @@
 | [`127.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/127.txt) | `FxIn` | ```OK``` |
 | [`61.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/61.txt) | `Clip` | ```TODO: check modulation``` |
 | [`62.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/62.txt) | `Overdrive` | ```error: no template file for the module with id 62``` |
-| [`28.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/28.txt) | `saturate` | ```error: no template file for the module with id 28``` |
+| [`28.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/28.txt) | `saturate` | ```OK``` |
 | [`34.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/34.txt) | `shpExp` | ```error: no template file for the module with id 34``` |
 | [`74.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/74.txt) | `WaveWrap` | ```OK``` |
 | [`83.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/83.txt) | `ShpStatic` | ```TODO: Inv x2 and Inv x3 are wrong for Nord. Need research``` |
