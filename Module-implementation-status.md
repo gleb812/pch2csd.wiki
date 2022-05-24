@@ -102,7 +102,7 @@
 | [`72.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/72.txt) | `NoteScaler` | ```OK``` |
 | [`158.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/158.txt) | `Glide` | ```error: no template file for the module with id 158``` |
 | [`198.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/198.txt) | `PitchTrack` | ```error: no template file for the module with id 198``` |
-| [`160.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/160.txt) | `ZeroCnt` | ```TODO: red mod``` |
+| [`160.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/160.txt) | `ZeroCnt` | ```TODO: check, esp. red type``` |
 | [`115.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/115.txt) | `LevScaler` | ```error: no template file for the module with id 115``` |
 | [`26.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/26.txt) | `LfoA` | ```OK``` |
 | [`190.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/190.txt) | `LfoB` | ```error: no template file for the module with id 190``` |
