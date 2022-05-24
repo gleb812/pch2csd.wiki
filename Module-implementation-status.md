@@ -109,7 +109,7 @@
 | [`24.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/24.txt) | `LfoC` | ```OK``` |
 | [`25.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/25.txt) | `LfoShpA` | ```error: no template file for the module with id 25``` |
 | [`68.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/68.txt) | `ClkGen` | ```OK``` |
-| [`20.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/20.txt) | `EnvADSR` | ```error (20.txt): in polymorphic modules, all opcodes must have 'ins' and/or 'outs' annotation``` |
+| [`20.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/20.txt) | `EnvADSR` | ```OK``` |
 | [`41.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/41.txt) | `EnvH` | ```TODO: Completed. Needs check for optimization``` |
 | [`55.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/55.txt) | `EnvD` | ```TODO: Completed. Check for optimization``` |
 | [`84.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/84.txt) | `EnvADR` | ```error: no template file for the module with id 84``` |
