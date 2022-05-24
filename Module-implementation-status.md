@@ -89,8 +89,8 @@
 | [`124.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/124.txt) | `Mux81` | ```OK``` |
 | [`21.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/21.txt) | `Mux18` | ```OK``` |
 | [`60.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/60.txt) | `Mux81X` | ```error: no template file for the module with id 60``` |
-| [`53.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/53.txt) | `sH` | ```error (53.txt): according to annotations there should be at least 3 'intypes' in the UDO``` |
-| [`139.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/139.txt) | `TH` | ```TODO: what is LOW level?``` |
+| [`53.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/53.txt) | `sH` | ```OK``` |
+| [`139.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/139.txt) | `TH` | ```OK``` |
 | [`144.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/144.txt) | `seqEvent` | ```OK``` |
 | [`145.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/145.txt) | `seqVal` | ```OK``` |
 | [`146.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/146.txt) | `seqLev` | ```OK``` |
