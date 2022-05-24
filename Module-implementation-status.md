@@ -102,7 +102,7 @@
 | [`72.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/72.txt) | `NoteScaler` | ```OK``` |
 | [`158.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/158.txt) | `Glide` | ```error: no template file for the module with id 158``` |
 | [`198.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/198.txt) | `PitchTrack` | ```error: no template file for the module with id 198``` |
-| [`160.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/160.txt) | `ZeroCnt` | ```error: no template file for the module with id 160``` |
+| [`160.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/160.txt) | `ZeroCnt` | ```TODO: red mod``` |
 | [`115.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/115.txt) | `LevScaler` | ```error: no template file for the module with id 115``` |
 | [`26.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/26.txt) | `LfoA` | ```OK``` |
 | [`190.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/190.txt) | `LfoB` | ```error: no template file for the module with id 190``` |
@@ -118,7 +118,7 @@
 | [`52.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/52.txt) | `EnvMulti` | ```error: no template file for the module with id 52``` |
 | [`169.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/169.txt) | `ModAHD` | ```error (169.txt): according to annotations there should be at least 8 'intypes' in the UDO``` |
 | [`23.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/23.txt) | `ModADSR` | ```error: no template file for the module with id 23``` |
-| [`94.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/94.txt) | `stChorus` | ```error: no template file for the module with id 94``` |
+| [`94.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/94.txt) | `stChorus` | ```TODO: check, esp. Detune and Amnt``` |
 | [`192.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/192.txt) | `Phaser` | ```error: no template file for the module with id 192``` |
 | [`89.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/89.txt) | `Flanger` | ```OK``` |
 | [`118.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/118.txt) | `Digitizer` | ```TODO: sample rate change is slightly different``` |
