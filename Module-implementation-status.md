@@ -110,14 +110,14 @@
 | [`25.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/25.txt) | `LfoShpA` | ```error: no template file for the module with id 25``` |
 | [`68.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/68.txt) | `ClkGen` | ```OK``` |
 | [`20.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/20.txt) | `EnvADSR` | ```OK``` |
-| [`41.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/41.txt) | `EnvH` | ```TODO: Completed. Needs check for optimization``` |
-| [`55.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/55.txt) | `EnvD` | ```TODO: Completed. Check for optimization``` |
+| [`41.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/41.txt) | `EnvH` | ```OK``` |
+| [`55.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/55.txt) | `EnvD` | ```OK``` |
 | [`84.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/84.txt) | `EnvADR` | ```error: no template file for the module with id 84``` |
-| [`46.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/46.txt) | `EnvAHD` | ```error (46.txt): according to annotations there should be at least 5 'intypes' in the UDO``` |
+| [`46.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/46.txt) | `EnvAHD` | ```OK``` |
 | [`119.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/119.txt) | `EnvADDSR` | ```error: no template file for the module with id 119``` |
 | [`52.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/52.txt) | `EnvMulti` | ```error: no template file for the module with id 52``` |
 | [`169.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/169.txt) | `ModAHD` | ```error (169.txt): according to annotations there should be at least 8 'intypes' in the UDO``` |
-| [`23.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/23.txt) | `ModADSR` | ```error: no template file for the module with id 23``` |
+| [`23.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/23.txt) | `ModADSR` | ```TODO: test if mod works``` |
 | [`94.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/94.txt) | `stChorus` | ```TODO: check, esp. Detune and Amnt``` |
 | [`192.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/192.txt) | `Phaser` | ```error: no template file for the module with id 192``` |
 | [`89.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/89.txt) | `Flanger` | ```OK``` |
