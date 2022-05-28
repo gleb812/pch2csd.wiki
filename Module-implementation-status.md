@@ -45,7 +45,7 @@
 | [`162.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/162.txt) | `FltComb` | ```error: no template file for the module with id 162``` |
 | [`125.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/125.txt) | `WahWah` | ```OK``` |
 | [`45.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/45.txt) | `FltVoice` | ```error: no template file for the module with id 45``` |
-| [`108.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/108.txt) | `Vocoder` | ```error: no template file for the module with id 108``` |
+| [`108.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/108.txt) | `Vocoder` | ```error (108.txt): in polymorphic modules, all opcodes must have 'ins' and/or 'outs' annotation```<br>```TODO: check follower time, check emphasis and monitor``` |
 | [`103.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/103.txt) | `EqPeak` | ```TODO: check if works``` |
 | [`32.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/32.txt) | `Eq2Band` | ```TODO: check if OK``` |
 | [`33.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/33.txt) | `Eq3Band` | ```OK``` |
