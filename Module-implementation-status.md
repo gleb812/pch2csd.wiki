@@ -116,7 +116,7 @@
 | [`46.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/46.txt) | `EnvAHD` | ```OK``` |
 | [`119.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/119.txt) | `EnvADDSR` | ```error: no template file for the module with id 119``` |
 | [`52.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/52.txt) | `EnvMulti` | ```error: no template file for the module with id 52``` |
-| [`169.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/169.txt) | `ModAHD` | ```error (169.txt): according to annotations there should be at least 8 'intypes' in the UDO``` |
+| [`169.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/169.txt) | `ModAHD` | ```error (169.txt): in polymorphic modules, all opcodes must have 'ins' and/or 'outs' annotation``` |
 | [`23.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/23.txt) | `ModADSR` | ```TODO: test if mod works``` |
 | [`94.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/94.txt) | `stChorus` | ```TODO: check, esp. Detune and Amnt``` |
 | [`192.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/192.txt) | `Phaser` | ```error: no template file for the module with id 192``` |
