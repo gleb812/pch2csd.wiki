@@ -27,7 +27,7 @@
 | [`58.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/58.txt) | `DrumSynth` | ```TODO: Sweeps``` |
 | [`13.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/13.txt) | `OscString` | ```error: no template file for the module with id 13``` |
 | [`180.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/180.txt) | `Operator` | ```error: no template file for the module with id 180``` |
-| [`165.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/165.txt) | `DXRouter` | ```error: no template file for the module with id 165``` |
+| [`165.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/165.txt) | `DXRouter` | ```error (165.txt): according to annotations there should be at least 13 'intypes' in the UDO```<br>```TODO: check``` |
 | [`27.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/27.txt) | `OscMaster` | ```TODO: check freq to midi conversion``` |
 | [`200.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/200.txt) | `RandomA` | ```TODO: env is exp, but should be more like sigmoid, also check param order!``` |
 | [`202.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/202.txt) | `RandomB` | ```error (202.txt): UDO variants have different number of intypes```<br>```TODO: env is exp, but should be more like sigmoid, also check param order!``` |
