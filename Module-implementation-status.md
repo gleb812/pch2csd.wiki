@@ -30,7 +30,7 @@
 | [`165.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/165.txt) | `DXRouter` | ```error: no template file for the module with id 165``` |
 | [`27.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/27.txt) | `OscMaster` | ```TODO: check freq to midi conversion``` |
 | [`200.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/200.txt) | `RandomA` | ```TODO: env is exp, but should be more like sigmoid, also check param order!``` |
-| [`202.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/202.txt) | `RandomB` | ```TODO: env is exp, but should be more like sigmoid, also check param order!``` |
+| [`202.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/202.txt) | `RandomB` | ```error (202.txt): UDO variants have different number of intypes```<br>```TODO: env is exp, but should be more like sigmoid, also check param order!``` |
 | [`204.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/204.txt) | `RndClkA` | ```error: no template file for the module with id 204``` |
 | [`206.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/206.txt) | `RndClkB` | ```error: no template file for the module with id 206``` |
 | [`205.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/205.txt) | `RndTrig` | ```error: no template file for the module with id 205``` |
@@ -45,7 +45,7 @@
 | [`162.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/162.txt) | `FltComb` | ```error: no template file for the module with id 162``` |
 | [`125.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/125.txt) | `WahWah` | ```OK``` |
 | [`45.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/45.txt) | `FltVoice` | ```error: no template file for the module with id 45``` |
-| [`108.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/108.txt) | `Vocoder` | ```error (108.txt): in polymorphic modules, all opcodes must have 'ins' and/or 'outs' annotation```<br>```TODO: check follower time, check emphasis and monitor``` |
+| [`108.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/108.txt) | `Vocoder` | ```TODO: check follower time, check emphasis and monitor``` |
 | [`103.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/103.txt) | `EqPeak` | ```TODO: check if works``` |
 | [`32.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/32.txt) | `Eq2Band` | ```TODO: check if OK``` |
 | [`33.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/33.txt) | `Eq3Band` | ```OK``` |
@@ -61,7 +61,7 @@
 | [`182.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/182.txt) | `DlyStereo` | ```TODO: filters and overall check``` |
 | [`43.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/43.txt) | `Constant` | ```OK``` |
 | [`188.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/188.txt) | `ConstSwM` | ```OK``` |
-| [`50.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/50.txt) | `ConstSwT` | ```OK``` |
+| [`50.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/50.txt) | `ConstSwT` | ```error (50.txt): UDO variants have different number of intypes``` |
 | [`112.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/112.txt) | `LevAdd` | ```OK``` |
 | [`157.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/157.txt) | `LevConv` | ```OK``` |
 | [`81.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/81.txt) | `LevAmp` | ```OK``` |
@@ -78,7 +78,7 @@
 | [`187.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/187.txt) | `sw21M` | ```OK``` |
 | [`100.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/100.txt) | `sw21` | ```OK``` |
 | [`79.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/79.txt) | `sw41` | ```OK``` |
-| [`15.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/15.txt) | `Sw81` | ```OK``` |
+| [`15.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/15.txt) | `Sw81` | ```error (15.txt): UDO variants have different number of intypes``` |
 | [`186.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/186.txt) | `sw12M` | ```OK``` |
 | [`90.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/90.txt) | `sw12` | ```OK``` |
 | [`88.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/88.txt) | `sw14` | ```OK``` |
@@ -133,7 +133,7 @@
 | [`28.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/28.txt) | `saturate` | ```OK``` |
 | [`34.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/34.txt) | `shpExp` | ```error: no template file for the module with id 34``` |
 | [`74.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/74.txt) | `WaveWrap` | ```OK``` |
-| [`83.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/83.txt) | `ShpStatic` | ```TODO: Inv x2 and Inv x3 are wrong for Nord. Need research``` |
+| [`83.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/83.txt) | `ShpStatic` | ```error (83.txt): UDO variants have different number of intypes```<br>```TODO: Inv x2 and Inv x3 are wrong for Nord. Need research``` |
 | [`82.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/82.txt) | `Rect` | ```OK``` |
 | [`184.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/184.txt) | `Mix11A` | ```OK``` |
 | [`185.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/185.txt) | `Mix11S` | ```OK``` |
