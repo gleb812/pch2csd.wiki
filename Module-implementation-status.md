@@ -30,7 +30,7 @@
 | [`165.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/165.txt) | `DXRouter` | ```TODO: check``` |
 | [`27.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/27.txt) | `OscMaster` | ```TODO: check freq to midi conversion``` |
 | [`200.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/200.txt) | `RandomA` | ```TODO: env is exp, but should be more like sigmoid, also check param order!``` |
-| [`202.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/202.txt) | `RandomB` | ```error (202.txt): no opcodes with name RandomB were found in the template; opcodes present: RandomA```<br>```TODO: env is exp, but should be more like sigmoid, also check param order!``` |
+| [`202.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/202.txt) | `RandomB` | ```TODO: env is exp, but should be more like sigmoid, also check param order!``` |
 | [`204.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/204.txt) | `RndClkA` | ```error: no template file for the module with id 204``` |
 | [`206.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/206.txt) | `RndClkB` | ```error: no template file for the module with id 206``` |
 | [`205.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/205.txt) | `RndTrig` | ```error: no template file for the module with id 205``` |
@@ -57,11 +57,11 @@
 | [`179.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/179.txt) | `DlyShiftReg` | ```OK``` |
 | [`178.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/178.txt) | `DlyClock` | ```OK``` |
 | [`176.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/176.txt) | `DelayA` | ```TODO: add filter``` |
-| [`177.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/177.txt) | `DelayB` | ```TODO: check modulation levels and filter types```<br>```TODO: check modulation levels and filter types``` |
+| [`177.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/177.txt) | `DelayB` | ```TODO: check modulation levels and filter types``` |
 | [`182.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/182.txt) | `DlyStereo` | ```TODO: filters and overall check``` |
 | [`43.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/43.txt) | `Constant` | ```OK``` |
 | [`188.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/188.txt) | `ConstSwM` | ```OK``` |
-| [`50.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/50.txt) | `ConstSwT` | ```error (50.txt): no opcodes with name ConstSwT were found in the template; opcodes present: ConstSwM``` |
+| [`50.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/50.txt) | `ConstSwT` | ```OK``` |
 | [`112.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/112.txt) | `LevAdd` | ```OK``` |
 | [`157.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/157.txt) | `LevConv` | ```OK``` |
 | [`81.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/81.txt) | `LevAmp` | ```OK``` |
