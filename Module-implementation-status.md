@@ -56,8 +56,8 @@
 | [`181.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/181.txt) | `DlyEight` | ```OK``` |
 | [`179.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/179.txt) | `DlyShiftReg` | ```OK``` |
 | [`178.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/178.txt) | `DlyClock` | ```OK``` |
-| [`176.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/176.txt) | `DelayA` | ```TODO: add filter``` |
-| [`177.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/177.txt) | `DelayB` | ```TODO: check modulation levels and filter types``` |
+| [`176.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/176.txt) | `DelayA` | ```TODO: check filter values``` |
+| [`177.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/177.txt) | `DelayB` | ```TODO: check modulation levels and filter values``` |
 | [`182.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/182.txt) | `DlyStereo` | ```TODO: filters and overall check``` |
 | [`43.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/43.txt) | `Constant` | ```OK``` |
 | [`188.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/188.txt) | `ConstSwM` | ```OK``` |
