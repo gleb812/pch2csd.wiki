@@ -105,9 +105,9 @@
 | [`160.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/160.txt) | `ZeroCnt` | ```TODO: check, esp. red type``` |
 | [`115.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/115.txt) | `LevScaler` | ```error: no template file for the module with id 115``` |
 | [`26.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/26.txt) | `LfoA` | ```OK``` |
-| [`190.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/190.txt) | `LfoB` | ```error: no template file for the module with id 190``` |
+| [`190.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/190.txt) | `LfoB` | ```TODO: double check everything``` |
 | [`24.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/24.txt) | `LfoC` | ```OK``` |
-| [`25.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/25.txt) | `LfoShpA` | ```error: no template file for the module with id 25``` |
+| [`25.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/25.txt) | `LfoShpA` | ```TODO: double check everything``` |
 | [`68.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/68.txt) | `ClkGen` | ```OK``` |
 | [`20.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/20.txt) | `EnvADSR` | ```OK``` |
 | [`41.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/41.txt) | `EnvH` | ```OK``` |
