@@ -8,7 +8,7 @@
 | [`171.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/171.txt) | `In4` | ```OK``` |
 | [`1.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/1.txt) | `Keyboard` | ```OK``` |
 | [`199.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/199.txt) | `MonoKey` | ```OK``` |
-| [`30.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/30.txt) | `Device` | ```error: no template file for the module with id 30``` |
+| [`30.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/30.txt) | `Device` | ```OK``` |
 | [`197.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/197.txt) | `status` | ```TODO: some decision on Voice No is needed``` |
 | [`156.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/156.txt) | `NoteDet` | ```TODO: Check me!``` |
 | [`126.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/126.txt) | `Name` | ```error: no template file for the module with id 126``` |
