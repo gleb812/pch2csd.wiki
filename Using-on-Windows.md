@@ -38,7 +38,7 @@ To install **pch2csd**:
     - If you see a warning stating “you are using pip version X; however,
       version Y is available” — ignore it.
 
-Test the installation by entering a command below — you should see an elephant.
+Test the installation by entering the command below — you should see an elephant.
 
 ```cmd
 python -m pch2csd -e
