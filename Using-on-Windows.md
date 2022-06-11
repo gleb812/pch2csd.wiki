@@ -29,7 +29,7 @@ Install Python:
 
 At this point you might need to restart your computer. Or re-login. Or neither if you're lucky. 
 
-To install **pch2csd**
+To install **pch2csd**:
 
 1. Open *Command Prompt*
     - For example, by pressing “Windows” key and typing “cmd”
