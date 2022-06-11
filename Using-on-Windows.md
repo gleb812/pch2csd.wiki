@@ -46,7 +46,7 @@ elephant.
 python -m pch2csd -e
 ```
 
-## Using on Windows
+## Using the command-line interface
 
 **pch2csd** is a console utility, you need to input commands into a prompt in
 order to make it work.
