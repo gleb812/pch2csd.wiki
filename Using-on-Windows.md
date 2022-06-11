@@ -60,7 +60,6 @@ Let's say you have a G2 patch on your desktop. Open **cmd** and enter a couple c
 2. Convert your patch (of course, you can replace *patch_name.pch2* with your
    patch's name):
    ```cmd
-   cd %HOME%\Desktop
    python -m pch2csd patch_name.pch2
    ```
 
