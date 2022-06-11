@@ -15,7 +15,7 @@ Install Git for Windows:
 Install Python:
 
 1. Get an installer, URL:
-   [https://www.python.org/downloads/][https://www.python.org/downloads/]
+   [https://www.python.org/downloads/](https://www.python.org/downloads/)
 2. Open it and click “Customize installation”
 3. Ensure all boxes are checked
     - (Optionial) Uncheck “py launcher” — personal preference, I don't know what
