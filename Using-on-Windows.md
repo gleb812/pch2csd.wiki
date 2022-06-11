@@ -1,5 +1,5 @@
-This is a step-by-step instruction how to install Python and use **pch2csd** on a
-Windows PC.
+This is a step-by-step instruction how to install Python and use **pch2csd** on
+a Windows PC.
 
 ## Installing Python and pch2csd
 
@@ -27,7 +27,8 @@ Install Python:
     - Precompile standard library
 6. Click “Install”
 
-At this point you might need to restart your computer. Or re-login. Or neither if you're lucky. 
+At this point you might need to restart your computer. Or re-login. Or neither
+if you're lucky.
 
 To install **pch2csd**:
 
@@ -38,7 +39,8 @@ To install **pch2csd**:
     - If you see a warning stating “you are using pip version X; however,
       version Y is available” — ignore it.
 
-Test the installation by entering the command below — you should see an elephant.
+Test the installation by entering the command below — you should see an
+elephant.
 
 ```cmd
 python -m pch2csd -e
@@ -49,13 +51,18 @@ python -m pch2csd -e
 **pch2csd** is a console utility, you need to input commands into a prompt in
 order to make it work.
 
-Let's say you have a G2 patch on your desktop. Enter the following commands one
-by one (of course, you can replace *patch_name.pch2* with your patch's name):
+Let's say you have a G2 patch on your desktop. Open **cmd** and enter a couple commands.
 
-```cmd
-cd %HOME%\Desktop
-python -m pch2csd patch_name.pch2
-```
+1. Move into the Desktop folder:
+   ```cmd
+   cd %HOME%\Desktop
+   ```
+2. Convert your patch (of course, you can replace *patch_name.pch2* with your
+   patch's name):
+   ```cmd
+   cd %HOME%\Desktop
+   python -m pch2csd patch_name.pch2
+   ```
 
 On success you should see a confirmation message like this:
 
@@ -63,4 +70,4 @@ On success you should see a confirmation message like this:
 conversion done, created file: C:\Users\login\Desktop\patch_name.pch2.csd
 ```
 
-The tool generated a Csound file that hopefully sounds like your Nord Modular
+The tool generated a Csound file that hopefully sounds like your Nord Modular.
