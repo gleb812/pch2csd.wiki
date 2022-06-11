@@ -27,7 +27,7 @@ Install Python:
     - Precompile standard library
 6. Click “Install”
 
-At this point you might need to restart your computer. Or re-login.
+At this point you might need to restart your computer. Or re-login. Or neither if you're lucky. 
 
 To install **pch2csd**
 
