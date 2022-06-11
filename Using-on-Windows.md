@@ -1,4 +1,4 @@
-This is a step-by-step instruction how to install Python and use pch2csd on a
+This is a step-by-step instruction how to install Python and use **pch2csd** on a
 Windows PC.
 
 ## Installing Python and pch2csd
