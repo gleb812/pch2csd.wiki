@@ -5,7 +5,7 @@ Windows PC.
 
 Install Git for Windows:
 
-1. Get a 64-bit installer installer, URL: [https://git-scm.com/](https://git-scm.com/)
+1. Get a 64-bit installer, URL: [https://git-scm.com/](https://git-scm.com/)
 2. Use default installation options
     - (Optional) Uncheck “Git GUI here” on the component selection screen —
       personal preference, I don't know what this is
