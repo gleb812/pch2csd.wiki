@@ -11,7 +11,7 @@
 | [`30.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/30.txt) | `Device` | ```OK``` |
 | [`197.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/197.txt) | `status` | ```TODO: some decision on Voice No is needed``` |
 | [`156.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/156.txt) | `NoteDet` | ```TODO: Check me!``` |
-| [`126.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/126.txt) | `Name` | ```error: no template file for the module with id 126``` |
+| [`126.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/126.txt) | `Name` | ```OK``` |
 | [`97.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/97.txt) | `OscA` | ```OK``` |
 | [`7.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/7.txt) | `OscB` | ```OK``` |
 | [`9.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/9.txt) | `OscC` | ```OK``` |
@@ -23,7 +23,7 @@
 | [`106.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/106.txt) | `OscNoise` | ```TODO: No Width Modulation``` |
 | [`31.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/31.txt) | `Noise` | ```OK``` |
 | [`29.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/29.txt) | `MetNoise` | ```error: no template file for the module with id 29``` |
-| [`196.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/196.txt) | `OscPerc` | ```error (196.txt): in polymorphic modules, all opcodes must have 'ins' and/or 'outs' annotation```<br>```TODO: Check Decay time``` |
+| [`196.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/196.txt) | `OscPerc` | ```TODO: Check Decay time``` |
 | [`58.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/58.txt) | `DrumSynth` | ```TODO: Sweeps``` |
 | [`13.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/13.txt) | `OscString` | ```error: no template file for the module with id 13``` |
 | [`180.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/180.txt) | `Operator` | ```error: no template file for the module with id 180``` |
