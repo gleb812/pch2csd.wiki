@@ -3,7 +3,7 @@ The [pch2csd](https://github.com/gleb812/pch2csd) project roadmap consists of fo
 # **1. To provide a working Csound model for any Nord G2 module, included in release version.**
 By the working Csound model we assume, that it passes minimal requirements, i.e. it's ins/out/maps/parameters are formally OK, Csound code has no errors, and. of course, the output at least slightly corresponds to the original Nord module.  
 
-# **1.1 To provide a working Csound model for any Nord G2 module.**
+## 1.1 To provide a working Csound model for any Nord G2 module.
 It is widely known that there are number of so-called 'hidden' modules in Nord. See [Brunov post at electro-forum.com](https://electro-music.com/forum/viewtopic.php?t=54650) Some of them seem rather interesting. 
 
 # **2. To provide an adequate Csound model for any Nord G2 module.**
