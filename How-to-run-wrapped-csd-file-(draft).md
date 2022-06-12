@@ -6,3 +6,10 @@ csound -odac name.csd
 The csd will run for a very long time. Once you decide to stop it, press Ctrl+C on Windows and Linux, Cmd + c on Mac to kill the running process in terminal.
 
 2. Render the sound. 
+
+3. Use the Csound score
+
+4. Use RT MIDI
+
+5. Use MIDI file
+
