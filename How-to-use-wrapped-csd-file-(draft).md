@@ -23,8 +23,9 @@ To render the sound you have to open terminal and run
 
 4. Use RT MIDI
 
-5. Use MIDI file
-csound -odac -Fmidi.mid name.csd
+5. Use MIDI file  
+In this case you'll have to use prepared MIDI file. To read it using Csound you need to run in terminal the following command:  
+`csound -odac -Fmidi.mid name.csd`
 
 6. Simulate RT MIDI
 There is a special Instrument 4 i the wrapped code to simulate the keyboard input. 
