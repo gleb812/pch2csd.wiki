@@ -3,7 +3,7 @@ Once you're lucky enough to get the desired .csd file without any visible errors
 1. Run it as it is. 
 You suppose to have some working patch in Nord, your favorite oscillator is connected to the filters, some logic modules control the routing, and your patch can work (at least some time) without any control from your side, so you just wanna hear the sound. In this case everything is already done for you. Just put your _MyPatch.csd_ file in the home directory, open terminal and run
 `csound -odac MyPatch.csd `
-By the default settings in the current version of wrapper, the wrapped csd will make Csound run for a very long time. Once you decide to stop it, press Ctrl+C on Windows and Linux, Cmd + c on Mac to kill the running process in terminal. For more versatile sound output settings, e.g. you have multiple audio devices, please refer to [Csound manual](https://csound.com/docs/manual/index.html) 
+By the default settings in the current version of wrapper, the wrapped csd will make Csound run for a very long time. Once you decide to stop it, press Ctrl+C on Windows and Linux, Cmd + c on Mac to kill the running process in terminal. For more versatile sound output settings, e.g. you have multiple audio devices, please refer to [Csound manual](https://csound.com/docs/manual/index.html). 
 
 2. Render the sound.
 By default, the CsScore part of csd orders Csound to run for a very long time. You need to fix it manually. Look for the three lines right after the <CsScore> tag, e.g.
