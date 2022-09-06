@@ -27,9 +27,9 @@ To render the sound you have to open terminal and run
 In this case you'll have to use prepared MIDI file. To read it using Csound you need to run in terminal the following command:  
 `csound -odac -Fmidi.mid name.csd`
 
-6. Simulate RT MIDI
-There is a special Instrument 4 i the wrapped code to simulate the keyboard input. 
-In order to use it, you have to comment lines for i1, i2 and i3, and uncomment line i4 0 1 64,
+6. Simulate RT MIDI  
+There is a special _Instrument 4_ in the wrapped code to simulate the keyboard input.  
+In order to use it, you have to comment the score lines for i1, i2 and i3, and uncomment line `i4 0 1 64`,
 where 1 - is a duration of simulated incoming MIDI note, 64 - MIDI pitch. You may also add more lines for Instrument 4.
 Remember, that after i4 you should write the start time, i.e. time when the note becomes active.
 You may run your code in RT (see 1), or render it offline (see 2).
