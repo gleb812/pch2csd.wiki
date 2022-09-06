@@ -44,7 +44,7 @@
 | [`102.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/102.txt) | `FltPhase` | ```error: no template file for the module with id 102``` |
 | [`162.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/162.txt) | `FltComb` | ```error: no template file for the module with id 162``` |
 | [`125.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/125.txt) | `WahWah` | ```OK``` |
-| [`45.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/45.txt) | `FltVoice` | ```error: no template file for the module with id 45``` |
+| [`45.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/45.txt) | `FltVoice` | ```TODO: check transition function. now it is just linear``` |
 | [`108.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/108.txt) | `Vocoder` | ```TODO: check follower time, check emphasis and monitor``` |
 | [`103.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/103.txt) | `EqPeak` | ```TODO: check if works``` |
 | [`32.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/32.txt) | `Eq2Band` | ```TODO: check if OK``` |
@@ -88,7 +88,7 @@
 | [`85.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/85.txt) | `WindSw` | ```OK``` |
 | [`124.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/124.txt) | `Mux81` | ```OK``` |
 | [`21.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/21.txt) | `Mux18` | ```OK``` |
-| [`60.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/60.txt) | `Mux81X` | ```error: no template file for the module with id 60``` |
+| [`60.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/60.txt) | `Mux81X` | ```OK``` |
 | [`53.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/53.txt) | `sH` | ```OK``` |
 | [`139.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/139.txt) | `TH` | ```OK``` |
 | [`144.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/144.txt) | `seqEvent` | ```OK``` |
@@ -131,7 +131,7 @@
 | [`61.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/61.txt) | `Clip` | ```TODO: check modulation``` |
 | [`62.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/62.txt) | `Overdrive` | ```error: no template file for the module with id 62``` |
 | [`28.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/28.txt) | `saturate` | ```OK``` |
-| [`34.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/34.txt) | `shpExp` | ```error: no template file for the module with id 34``` |
+| [`34.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/34.txt) | `shpExp` | ```TODO: modulation & table optimization``` |
 | [`74.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/74.txt) | `WaveWrap` | ```OK``` |
 | [`83.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/83.txt) | `shpStatic` | ```TODO: Inv x2 and Inv x3 are wrong for Nord. Need research``` |
 | [`82.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/82.txt) | `Rect` | ```OK``` |
