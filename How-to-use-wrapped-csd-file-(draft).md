@@ -6,7 +6,7 @@ You suppose to have some working patch in Nord, your favorite oscillator is conn
 By the default settings in the current version of wrapper, the wrapped csd will make Csound run for a very long time. Once you decide to stop it, press Ctrl+C on Windows and Linux, Cmd + c on Mac to kill the running process in terminal. For more versatile sound output settings, e.g. you have multiple audio devices, please refer to [Csound manual](https://csound.com/docs/manual/index.html). 
 
 2. Render the sound.
-By default, the CsScore part of csd orders Csound to run for a very long time. You need to fix it manually. Look for the three lines right after the <CsScore> tag, e.g.
+By default, the CsScore part of csd orders Csound to run for a very long time. You need to fix it manually. Look for the three lines right after the _CsScore_ tag, e.g.
 `i1 0 [60 * 60 * 24 * 7]
 i2 0 [60 * 60 * 24 * 7]
 i3 0 [60 * 60 * 24 * 7]`
