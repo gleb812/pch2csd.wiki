@@ -10,7 +10,6 @@ By default, the CsScore part of csd orders Csound to run for a very long time. Y
 `i1 0 [60 * 60 * 24 * 7]`  
 `i2 0 [60 * 60 * 24 * 7]`  
 `i3 0 [60 * 60 * 24 * 7]`  
-
 You have to write the following instead  
 `i1 0 30  `  
 `i2 0 30  `  
