@@ -103,7 +103,7 @@
 | [`158.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/158.txt) | `Glide` | ```error: no template file for the module with id 158``` |
 | [`198.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/198.txt) | `PitchTrack` | ```error: no template file for the module with id 198``` |
 | [`160.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/160.txt) | `ZeroCnt` | ```TODO: check, esp. red type``` |
-| [`115.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/115.txt) | `LevScaler` | ```error: no template file for the module with id 115``` |
+| [`115.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/115.txt) | `LevScaler` | ```OK``` |
 | [`26.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/26.txt) | `LfoA` | ```OK``` |
 | [`190.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/190.txt) | `LfoB` | ```TODO: double check everything``` |
 | [`24.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/24.txt) | `LfoC` | ```OK``` |
@@ -123,7 +123,7 @@
 | [`89.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/89.txt) | `Flanger` | ```OK``` |
 | [`118.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/118.txt) | `Digitizer` | ```TODO: sample rate change is slightly different``` |
 | [`98.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/98.txt) | `FreqShift` | ```TODO: check if works + NM is dirtier``` |
-| [`167.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/167.txt) | `PShift` | ```error: no template file for the module with id 167``` |
+| [`167.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/167.txt) | `PShift` | ```OK``` |
 | [`63.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/63.txt) | `scratch` | ```error: no template file for the module with id 63``` |
 | [`12.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/12.txt) | `Reverb` | ```error: no template file for the module with id 12``` |
 | [`150.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/150.txt) | `Compress` | ```error: no template file for the module with id 150``` |
