@@ -25,7 +25,7 @@
 | [`29.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/29.txt) | `MetNoise` | ```error: no template file for the module with id 29``` |
 | [`196.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/196.txt) | `OscPerc` | ```TODO: Check Decay time``` |
 | [`58.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/58.txt) | `DrumSynth` | ```TODO: Sweeps``` |
-| [`13.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/13.txt) | `OscString` | ```error: no template file for the module with id 13``` |
+| [`13.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/13.txt) | `OscString` | ```OK``` |
 | [`180.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/180.txt) | `Operator` | ```error: no template file for the module with id 180``` |
 | [`165.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/165.txt) | `DXRouter` | ```TODO: check``` |
 | [`27.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/27.txt) | `OscMaster` | ```TODO: check freq to midi conversion``` |
@@ -40,7 +40,7 @@
 | [`51.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/51.txt) | `FltNord` | ```error: no template file for the module with id 51``` |
 | [`92.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/92.txt) | `FltClassic` | ```TODO: KBT, Pitch modulation..``` |
 | [`49.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/49.txt) | `FltMulti` | ```error: no template file for the module with id 49``` |
-| [`54.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/54.txt) | `FltStatic` | ```OK``` |
+| [`54.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/54.txt) | `FltStatic` | ```TODO: no GC (Gain Compensation) & check RES values``` |
 | [`102.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/102.txt) | `FltPhase` | ```error: no template file for the module with id 102``` |
 | [`162.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/162.txt) | `FltComb` | ```error: no template file for the module with id 162``` |
 | [`125.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/125.txt) | `WahWah` | ```OK``` |
@@ -97,10 +97,10 @@
 | [`121.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/121.txt) | `seqNote` | ```OK``` |
 | [`154.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/154.txt) | `seqCtr` | ```OK``` |
 | [`75.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/75.txt) | `NoteQuant` | ```OK``` |
-| [`152.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/152.txt) | `KeyQuant` | ```error: no template file for the module with id 152``` |
+| [`152.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/152.txt) | `KeyQuant` | ```TODO: Even mode is not implemented, Range needs check``` |
 | [`22.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/22.txt) | `PartQuant` | ```error: no template file for the module with id 22``` |
 | [`72.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/72.txt) | `NoteScaler` | ```OK``` |
-| [`158.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/158.txt) | `Glide` | ```error: no template file for the module with id 158``` |
+| [`158.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/158.txt) | `Glide` | ```OK``` |
 | [`198.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/198.txt) | `PitchTrack` | ```error: no template file for the module with id 198``` |
 | [`160.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/160.txt) | `ZeroCnt` | ```TODO: check, esp. red type``` |
 | [`115.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/115.txt) | `LevScaler` | ```OK``` |
@@ -126,7 +126,7 @@
 | [`167.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/167.txt) | `PShift` | ```OK``` |
 | [`63.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/63.txt) | `scratch` | ```error: no template file for the module with id 63``` |
 | [`12.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/12.txt) | `Reverb` | ```error: no template file for the module with id 12``` |
-| [`150.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/150.txt) | `Compress` | ```error: no template file for the module with id 150``` |
+| [`150.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/150.txt) | `Compress` | ```error (150.txt, line 1): can't parse the annotation```<br>```TODO: check it``` |
 | [`127.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/127.txt) | `FxIn` | ```OK``` |
 | [`61.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/61.txt) | `Clip` | ```TODO: check modulation``` |
 | [`62.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/62.txt) | `Overdrive` | ```error: no template file for the module with id 62``` |
