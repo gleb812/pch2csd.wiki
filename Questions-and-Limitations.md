@@ -8,5 +8,5 @@ The original NM2 had 4 bus channels to route the audio between so-called Slots, 
 There are 4 Slots in the original NM2 (Slots A...D). Each posses VA part and FX part. The VA part can be polyphonic. In the current implementation we have a single SLOT A. Most patches are just one-slot patches, though to provide the compatibility, probably we have to support NM2 performance format. 
 
 ### 4. Reverb
-So far it seems problematic to build the model of the algorithmic reverb used in NM2. Probably the convolution can solve this. Meanwhile I guess NM2 reverb was never a feature everybody would hunt for. So the easiest solution could be just tweaking Sound's reverbsc opcode.
+So far it seems problematic to build the model of the algorithmic reverb used in NM2. Probably the convolution can solve this. Meanwhile I guess NM2 reverb was never a feature everybody would hunt for. So the easiest solution could be just tweaking Sound's reverbsc opcode. Pssss! meanwhile any anonymous insides are welcome. 
   
