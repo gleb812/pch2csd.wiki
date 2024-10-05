@@ -112,7 +112,7 @@
 | [`20.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/20.txt) | `EnvADSR` | ```OK``` |
 | [`41.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/41.txt) | `EnvH` | ```OK``` |
 | [`55.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/55.txt) | `EnvD` | ```OK``` |
-| [`84.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/84.txt) | `EnvADR` | ```error: no template file for the module with id 84``` |
+| [`84.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/84.txt) | `EnvADR` | ```TODO: Trig/Gate not yet implemented``` |
 | [`46.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/46.txt) | `EnvAHD` | ```OK``` |
 | [`119.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/119.txt) | `EnvADDSR` | ```OK``` |
 | [`52.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/52.txt) | `EnvMulti` | ```OK``` |
