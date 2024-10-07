@@ -126,7 +126,7 @@
 | [`167.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/167.txt) | `PShift` | ```OK``` |
 | [`63.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/63.txt) | `scratch` | ```error: no template file for the module with id 63``` |
 | [`12.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/12.txt) | `Reverb` | ```error: no template file for the module with id 12``` |
-| [`150.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/150.txt) | `Compress` | ```error (150.txt): no opcodes with name Compress were found in the template; opcodes present: compress```<br>```TODO: check it``` |
+| [`150.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/150.txt) | `Compress` | ```TODO: check it``` |
 | [`127.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/127.txt) | `FxIn` | ```OK``` |
 | [`61.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/61.txt) | `Clip` | ```TODO: check modulation``` |
 | [`62.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/62.txt) | `Overdrive` | ```error: no template file for the module with id 62``` |
