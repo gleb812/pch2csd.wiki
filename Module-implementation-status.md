@@ -119,7 +119,7 @@
 | [`169.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/169.txt) | `ModAHD` | ```OK``` |
 | [`23.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/23.txt) | `ModADSR` | ```TODO: test if mod works``` |
 | [`94.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/94.txt) | `stChorus` | ```TODO: check, esp. Detune and Amnt``` |
-| [`192.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/192.txt) | `Phaser` | ```error: no template file for the module with id 192``` |
+| [`192.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/192.txt) | `Phaser` | ```OK``` |
 | [`89.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/89.txt) | `Flanger` | ```OK``` |
 | [`118.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/118.txt) | `Digitizer` | ```TODO: sample rate change is slightly different``` |
 | [`98.txt`](https://github.com/gleb812/pch2csd/blob/master/pch2csd/resources/templates/modules/98.txt) | `FreqShift` | ```TODO: check if works + NM is dirtier``` |
