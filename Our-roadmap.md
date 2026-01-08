@@ -23,7 +23,7 @@ Every model should behave as close as possible to the original Nord's one. For s
 ## 3. To organize the testing session for factory presets (Nord G2 4 factory banks)
 We suppose that even if all modules will be carefully reversed and translated to Csound, their combinations i.e. Nord patches, would provide some different behavior, especially for random-based patches. Thus, we will publish the results of initial testing session outcome analysis. 
 
-## 5. To add some other Nord G2 editor features
+## 4. To add some other Nord G2 editor features
 This step may include implementation of controller panels, variation selection support, mutator etc.
 It is hard to predict the outcome here. 
 
