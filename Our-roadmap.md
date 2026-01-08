@@ -1,6 +1,6 @@
 The [pch2csd](https://github.com/gleb812/pch2csd) project roadmap consists of the following steps (updated 08/01/2026):
 
-## 0. To develop a modern web interface for Nord Modular patch editing and conversion
+## 0. To develop a modern web interface for NM G2 patch editing and conversion
 
 ### 0.1 Basic JSON patch editor
 Create a web application that can load, view, and edit JSON exports of NM G2 patches. The interface should provide visual representation of modules and cables, with drag-and-drop module placement and real-time parameter editing. This will serve as a foundation for a modern patch editor while maintaining compatibility with the existing pch2csd ecosystem.
